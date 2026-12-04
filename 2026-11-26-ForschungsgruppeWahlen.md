@@ -36,19 +36,19 @@
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#alternative-für-deutschland-(esn)">Alternative für Deutschland (ESN)</a> | 0 | 25 | 25–28 |25–28 |24–31 |23–31 |
-| <a href="#christlich-demokratische-union-deutschlands-(epp)">Christlich Demokratische Union Deutschlands (EPP)</a> | 0 | 16 | 14–16 |14–16 |14–17 |13–18 |
-| <a href="#bündnis-90/die-grünen-(greens/efa)">Bündnis 90/Die Grünen (Greens/EFA)</a> | 0 | 15 | 13–15 |12–16 |12–16 |11–17 |
-| <a href="#sozialdemokratische-partei-deutschlands-(s&d)">Sozialdemokratische Partei Deutschlands (S&D)</a> | 0 | 13 | 12–14 |12–15 |12–15 |11–16 |
-| <a href="#die-linke-(gue/ngl)">Die Linke (GUE/NGL)</a> | 0 | 10 | 9–12 |8–12 |8–12 |7–12 |
-| <a href="#bündnis-sahra-wagenknecht-(ni)">Bündnis Sahra Wagenknecht (NI)</a> | 0 | 5 | 4–5 |4–5 |4–6 |3–6 |
-| <a href="#christlich-soziale-union-in-bayern-(epp)">Christlich-Soziale Union in Bayern (EPP)</a> | 0 | 4 | 3–5 |3–5 |3–5 |3–6 |
+| <a href="#alternative-für-deutschland-(esn)">Alternative für Deutschland (ESN)</a> | 0 | 27 | 25–27 |25–29 |25–29 |24–31 |
+| <a href="#christlich-demokratische-union-deutschlands-(epp)">Christlich Demokratische Union Deutschlands (EPP)</a> | 0 | 14 | 14–17 |14–18 |14–18 |13–19 |
+| <a href="#bündnis-90/die-grünen-(greens/efa)">Bündnis 90/Die Grünen (Greens/EFA)</a> | 0 | 14 | 14–15 |13–15 |12–16 |12–17 |
+| <a href="#sozialdemokratische-partei-deutschlands-(s&d)">Sozialdemokratische Partei Deutschlands (S&D)</a> | 0 | 14 | 12–14 |12–14 |12–15 |11–15 |
+| <a href="#die-linke-(gue/ngl)">Die Linke (GUE/NGL)</a> | 0 | 9 | 8–11 |8–11 |8–12 |7–13 |
+| <a href="#bündnis-sahra-wagenknecht-(ni)">Bündnis Sahra Wagenknecht (NI)</a> | 0 | 5 | 4–5 |4–6 |4–6 |4–6 |
+| <a href="#christlich-soziale-union-in-bayern-(epp)">Christlich-Soziale Union in Bayern (EPP)</a> | 0 | 4 | 4–5 |4–5 |3–5 |3–6 |
 | <a href="#freie-demokratische-partei-(re)">Freie Demokratische Partei (RE)</a> | 0 | 3 | 3 |2–3 |2–4 |2–4 |
-| <a href="#freie-wähler-(re)">Freie Wähler (RE)</a> | 0 | 2 | 1–2 |1–2 |1–2 |1–3 |
-| <a href="#partei-mensch-klima-tierschutz-(gue/ngl)">Partei Mensch Klima Tierschutz (GUE/NGL)</a> | 0 | 1 | 1 |1 |1 |0–2 |
+| <a href="#freie-wähler-(re)">Freie Wähler (RE)</a> | 0 | 2 | 1–2 |1–2 |1–2 |1–2 |
+| <a href="#partei-mensch-klima-tierschutz-(gue/ngl)">Partei Mensch Klima Tierschutz (GUE/NGL)</a> | 0 | 1 | 1 |1 |1 |1–2 |
 | <a href="#volt-europa-(greens/efa)">Volt Europa (Greens/EFA)</a> | 0 | 1 | 0–1 |0–1 |0–1 |0–2 |
 | <a href="#die-partei-(ni)">Die PARTEI (NI)</a> | 0 | 1 | 0–1 |0–1 |0–1 |0–1 |
-| <a href="#basisdemokratische-partei-deutschland-(*)">Basisdemokratische Partei Deutschland (*)</a> | 0 | 0 | 0 |0 |0–1 |0–1 |
+| <a href="#basisdemokratische-partei-deutschland-(*)">Basisdemokratische Partei Deutschland (*)</a> | 0 | 0 | 0 |0 |0 |0–1 |
 
 ### Alternative für Deutschland (ESN)
 
@@ -80,16 +80,16 @@
 | 19 | 0% | 100% |  |
 | 20 | 0% | 100% |  |
 | 21 | 0% | 100% |  |
-| 22 | 0.2% | 100% |  |
-| 23 | 0.8% | 99.8% |  |
-| 24 | 2% | 99.0% |  |
-| 25 | 48% | 97% | Median |
-| 26 | 34% | 49% |  |
-| 27 | 3% | 15% |  |
-| 28 | 7% | 12% |  |
-| 29 | 2% | 5% |  |
-| 30 | 0.3% | 3% |  |
-| 31 | 3% | 3% |  |
+| 22 | 0.1% | 100% |  |
+| 23 | 0.2% | 99.9% |  |
+| 24 | 1.4% | 99.7% |  |
+| 25 | 14% | 98% |  |
+| 26 | 15% | 84% |  |
+| 27 | 60% | 69% | Median |
+| 28 | 4% | 9% |  |
+| 29 | 4% | 5% |  |
+| 30 | 0.2% | 0.9% |  |
+| 31 | 0.7% | 0.7% |  |
 | 32 | 0% | 0% |  |
 
 ### Christlich Demokratische Union Deutschlands (EPP)
@@ -113,14 +113,15 @@
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
 | 12 | 0.1% | 100% |  |
-| 13 | 0.7% | 99.9% |  |
-| 14 | 21% | 99.1% |  |
-| 15 | 5% | 78% |  |
-| 16 | 68% | 73% | Median |
-| 17 | 4% | 5% |  |
-| 18 | 0.9% | 1.1% |  |
-| 19 | 0.2% | 0.2% |  |
-| 20 | 0% | 0% |  |
+| 13 | 0.5% | 99.9% |  |
+| 14 | 53% | 99.4% | Median |
+| 15 | 8% | 47% |  |
+| 16 | 27% | 39% |  |
+| 17 | 4% | 12% |  |
+| 18 | 7% | 8% |  |
+| 19 | 0.4% | 0.5% |  |
+| 20 | 0.1% | 0.1% |  |
+| 21 | 0% | 0% |  |
 
 ### Bündnis 90/Die Grünen (Greens/EFA)
 
@@ -141,14 +142,14 @@
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
-| 11 | 1.5% | 100% |  |
-| 12 | 6% | 98.5% |  |
-| 13 | 5% | 93% |  |
-| 14 | 31% | 87% |  |
-| 15 | 49% | 57% | Median |
-| 16 | 7% | 8% |  |
-| 17 | 1.2% | 1.3% |  |
-| 18 | 0.1% | 0.1% |  |
+| 11 | 0.4% | 100% |  |
+| 12 | 2% | 99.6% |  |
+| 13 | 6% | 97% |  |
+| 14 | 61% | 92% | Median |
+| 15 | 28% | 31% |  |
+| 16 | 2% | 3% |  |
+| 17 | 0.4% | 0.6% |  |
+| 18 | 0.2% | 0.2% |  |
 | 19 | 0% | 0% |  |
 
 ### Sozialdemokratische Partei Deutschlands (S&D)
@@ -169,13 +170,13 @@
 | 7 | 0% | 100% |  |
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
-| 10 | 0.2% | 100% |  |
-| 11 | 0.8% | 99.8% |  |
-| 12 | 20% | 98.9% |  |
-| 13 | 47% | 79% | Median |
-| 14 | 27% | 32% |  |
-| 15 | 4% | 5% |  |
-| 16 | 0.9% | 1.0% |  |
+| 10 | 0.1% | 100% |  |
+| 11 | 1.0% | 99.9% |  |
+| 12 | 10% | 98.9% |  |
+| 13 | 23% | 89% |  |
+| 14 | 63% | 65% | Median |
+| 15 | 2% | 3% |  |
+| 16 | 0.4% | 0.5% |  |
 | 17 | 0% | 0% |  |
 
 ### Die Linke (GUE/NGL)
@@ -193,13 +194,14 @@
 | 4 | 0% | 100% |  |
 | 5 | 0% | 100% |  |
 | 6 | 0% | 100% |  |
-| 7 | 0.7% | 100% |  |
-| 8 | 7% | 99.3% |  |
-| 9 | 25% | 92% |  |
-| 10 | 33% | 67% | Median |
-| 11 | 21% | 34% |  |
-| 12 | 13% | 13% |  |
-| 13 | 0% | 0% |  |
+| 7 | 1.5% | 100% |  |
+| 8 | 14% | 98.5% |  |
+| 9 | 54% | 84% | Median |
+| 10 | 18% | 31% |  |
+| 11 | 8% | 12% |  |
+| 12 | 4% | 5% |  |
+| 13 | 1.1% | 1.1% |  |
+| 14 | 0% | 0% |  |
 
 ### Bündnis Sahra Wagenknecht (NI)
 
@@ -212,10 +214,10 @@
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 1.1% | 100% |  |
-| 4 | 15% | 98.9% |  |
-| 5 | 78% | 83% | Median |
-| 6 | 5% | 5% |  |
+| 3 | 0.5% | 100% |  |
+| 4 | 17% | 99.5% |  |
+| 5 | 73% | 83% | Median |
+| 6 | 10% | 10% |  |
 | 7 | 0.1% | 0.1% |  |
 | 8 | 0% | 0% |  |
 
@@ -229,11 +231,11 @@
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 0.1% | 100% |  |
-| 3 | 14% | 99.9% |  |
-| 4 | 61% | 86% | Median |
-| 5 | 24% | 26% |  |
-| 6 | 2% | 2% |  |
+| 2 | 0% | 100% |  |
+| 3 | 5% | 100% |  |
+| 4 | 80% | 95% | Median |
+| 5 | 15% | 15% |  |
+| 6 | 0.8% | 0.8% |  |
 | 7 | 0% | 0% |  |
 
 ### Freie Demokratische Partei (RE)
@@ -247,9 +249,9 @@
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 10% | 100% |  |
-| 3 | 86% | 90% | Median |
-| 4 | 4% | 5% |  |
-| 5 | 0.3% | 0.3% |  |
+| 3 | 87% | 90% | Median |
+| 4 | 3% | 3% |  |
+| 5 | 0.1% | 0.1% |  |
 | 6 | 0% | 0% |  |
 
 ### Freie Wähler (RE)
@@ -261,9 +263,9 @@
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 40% | 100% |  |
-| 2 | 59% | 60% | Median |
-| 3 | 0.6% | 0.6% |  |
+| 1 | 35% | 100% |  |
+| 2 | 65% | 65% | Median |
+| 3 | 0.2% | 0.2% |  |
 | 4 | 0% | 0% |  |
 
 ### Partei Mensch Klima Tierschutz (GUE/NGL)
@@ -274,9 +276,9 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 1.0% | 100% | Last Result |
-| 1 | 98% | 99.0% | Median |
-| 2 | 0.9% | 0.9% |  |
+| 0 | 0.4% | 100% | Last Result |
+| 1 | 98.8% | 99.6% | Median |
+| 2 | 0.7% | 0.7% |  |
 | 3 | 0% | 0% |  |
 
 ### Volt Europa (Greens/EFA)
@@ -287,9 +289,9 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 15% | 100% | Last Result |
-| 1 | 84% | 85% | Median |
-| 2 | 1.3% | 1.3% |  |
+| 0 | 17% | 100% | Last Result |
+| 1 | 82% | 83% | Median |
+| 2 | 1.4% | 1.4% |  |
 | 3 | 0% | 0% |  |
 
 ### Die PARTEI (NI)
@@ -300,10 +302,9 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 43% | 100% | Last Result |
-| 1 | 56% | 57% | Median |
-| 2 | 0.1% | 0.1% |  |
-| 3 | 0% | 0% |  |
+| 0 | 26% | 100% | Last Result |
+| 1 | 74% | 74% | Median |
+| 2 | 0% | 0% |  |
 
 ### Basisdemokratische Partei Deutschland (*)
 
@@ -313,8 +314,8 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 96% | 100% | Last Result, Median |
-| 1 | 4% | 4% |  |
+| 0 | 98% | 100% | Last Result, Median |
+| 1 | 2% | 2% |  |
 | 2 | 0% | 0% |  |
 
 
@@ -326,9 +327,9 @@
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Alternative für Deutschland (ESN) | 0 | 25 | 0% | 25–28 | 25–28 | 24–31 | 23–31 |
-| Sozialdemokratische Partei Deutschlands (S&D) | 0 | 13 | 0% | 12–14 | 12–15 | 12–15 | 11–16 |
-| Bündnis Sahra Wagenknecht (NI) – Die PARTEI (NI) | 0 | 6 | 0% | 5–6 | 4–6 | 4–6 | 4–7 |
+| Alternative für Deutschland (ESN) | 0 | 27 | 0% | 25–27 | 25–29 | 25–29 | 24–31 |
+| Sozialdemokratische Partei Deutschlands (S&D) | 0 | 14 | 0% | 12–14 | 12–14 | 12–15 | 11–15 |
+| Bündnis Sahra Wagenknecht (NI) – Die PARTEI (NI) | 0 | 6 | 0% | 5–6 | 5–6 | 4–6 | 4–7 |
 
 ### Alternative für Deutschland (ESN)
 
@@ -358,16 +359,16 @@
 | 19 | 0% | 100% |  |
 | 20 | 0% | 100% |  |
 | 21 | 0% | 100% |  |
-| 22 | 0.2% | 100% |  |
-| 23 | 0.8% | 99.8% |  |
-| 24 | 2% | 99.0% |  |
-| 25 | 48% | 97% | Median |
-| 26 | 34% | 49% |  |
-| 27 | 3% | 15% |  |
-| 28 | 7% | 12% |  |
-| 29 | 2% | 5% |  |
-| 30 | 0.3% | 3% |  |
-| 31 | 3% | 3% |  |
+| 22 | 0.1% | 100% |  |
+| 23 | 0.2% | 99.9% |  |
+| 24 | 1.4% | 99.7% |  |
+| 25 | 14% | 98% |  |
+| 26 | 15% | 84% |  |
+| 27 | 60% | 69% | Median |
+| 28 | 4% | 9% |  |
+| 29 | 4% | 5% |  |
+| 30 | 0.2% | 0.9% |  |
+| 31 | 0.7% | 0.7% |  |
 | 32 | 0% | 0% |  |
 
 ### Sozialdemokratische Partei Deutschlands (S&D)
@@ -386,13 +387,13 @@
 | 7 | 0% | 100% |  |
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
-| 10 | 0.2% | 100% |  |
-| 11 | 0.8% | 99.8% |  |
-| 12 | 20% | 98.9% |  |
-| 13 | 47% | 79% | Median |
-| 14 | 27% | 32% |  |
-| 15 | 4% | 5% |  |
-| 16 | 0.9% | 1.0% |  |
+| 10 | 0.1% | 100% |  |
+| 11 | 1.0% | 99.9% |  |
+| 12 | 10% | 98.9% |  |
+| 13 | 23% | 89% |  |
+| 14 | 63% | 65% | Median |
+| 15 | 2% | 3% |  |
+| 16 | 0.4% | 0.5% |  |
 | 17 | 0% | 0% |  |
 
 ### Bündnis Sahra Wagenknecht (NI) – Die PARTEI (NI)
@@ -404,13 +405,12 @@
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 0.4% | 100% |  |
-| 4 | 9% | 99.6% |  |
-| 5 | 38% | 91% |  |
-| 6 | 52% | 53% | Median |
-| 7 | 0.6% | 0.6% |  |
-| 8 | 0.1% | 0.1% |  |
-| 9 | 0% | 0% |  |
+| 3 | 0.2% | 100% |  |
+| 4 | 3% | 99.8% |  |
+| 5 | 28% | 97% |  |
+| 6 | 67% | 68% | Median |
+| 7 | 1.0% | 1.1% |  |
+| 8 | 0% | 0% |  |
 
 
 ## Technical Information
@@ -424,6 +424,6 @@
 ### Calculations
 
 + **Sample size:** 1046
-+ **Simulations done:** 1,048,576
-+ **Error estimate:** 1.75%
++ **Simulations done:** 2,097,152
++ **Error estimate:** 2.21%
 

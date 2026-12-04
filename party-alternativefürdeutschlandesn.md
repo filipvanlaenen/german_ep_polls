@@ -692,9 +692,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 26 | 24–28 | 24–28 | 23–29 | 22–30 |
-| [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 26 | 25–29 | 25–29 | 24–29 | 23–29 |
-| [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 25 | 25–28 | 25–28 | 24–31 | 23–31 |
+| N/A | [Poll Average](average.html) | 26 | 24–28 | 24–29 | 23–29 | 22–30 |
+| [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 27 | 25–29 | 25–29 | 25–29 | 24–29 |
+| [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 27 | 25–27 | 25–29 | 25–29 | 24–31 |
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 26 | 25–28 | 25–28 | 25–28 | 24–30 |
 | [17–23 November 2026](2026-11-23-Forsa.html) | Forsa <br> RTL n-tv | 24 | 23–26 | 23–26 | 23–26 | 21–27 |
 | [16–20 November 2026](2026-11-20-INSAandYouGov.html) | INSA and YouGov |  |  |  |  |  |
@@ -1354,16 +1354,16 @@ The following table shows the probability mass function per seat for the [poll a
 | 19 | 0% | 100% |  |
 | 20 | 0% | 100% |  |
 | 21 | 0.2% | 100% |  |
-| 22 | 0.4% | 99.8% |  |
+| 22 | 0.3% | 99.8% |  |
 | 23 | 3% | 99.4% |  |
 | 24 | 10% | 97% |  |
-| 25 | 23% | 86% |  |
-| 26 | 28% | 63% | Median |
-| 27 | 16% | 35% |  |
-| 28 | 14% | 19% |  |
-| 29 | 4% | 4% |  |
-| 30 | 0.4% | 0.8% |  |
-| 31 | 0.4% | 0.4% |  |
+| 25 | 15% | 86% |  |
+| 26 | 23% | 71% | Median |
+| 27 | 25% | 48% |  |
+| 28 | 15% | 23% |  |
+| 29 | 8% | 9% |  |
+| 30 | 0.4% | 0.5% |  |
+| 31 | 0.1% | 0.1% |  |
 | 32 | 0% | 0% |  |
 
 

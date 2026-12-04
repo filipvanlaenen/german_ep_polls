@@ -1311,7 +1311,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 1 | 0% | 100% |  |
 | 2 | 3% | 100% |  |
 | 3 | 29% | 97% |  |
-| 4 | 44% | 68% | Median |
+| 4 | 43% | 68% | Median |
 | 5 | 21% | 25% |  |
 | 6 | 4% | 4% |  |
 | 7 | 0% | 0% |  |

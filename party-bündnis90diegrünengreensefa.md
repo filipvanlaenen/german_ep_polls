@@ -681,7 +681,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 15 | 13–16 | 12–17 | 12–17 | 12–18 |
 | [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 13 | 12–15 | 12–15 | 12–15 | 11–16 |
-| [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 15 | 13–15 | 12–16 | 12–16 | 11–17 |
+| [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 14 | 14–15 | 13–15 | 12–16 | 12–17 |
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 14 | 13–15 | 13–15 | 12–15 | 12–16 |
 | [17–23 November 2026](2026-11-23-Forsa.html) | Forsa <br> RTL n-tv | 16 | 14–17 | 14–17 | 14–17 | 13–18 |
 | [16–20 November 2026](2026-11-20-INSAandYouGov.html) | INSA and YouGov |  |  |  |  |  |
@@ -1331,13 +1331,13 @@ The following table shows the probability mass function per seat for the [poll a
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0.3% | 100% |  |
-| 12 | 5% | 99.7% |  |
-| 13 | 12% | 94% |  |
-| 14 | 21% | 82% |  |
-| 15 | 36% | 61% | Median |
-| 16 | 17% | 25% |  |
+| 12 | 7% | 99.7% |  |
+| 13 | 12% | 93% |  |
+| 14 | 26% | 81% |  |
+| 15 | 31% | 55% | Median |
+| 16 | 16% | 24% |  |
 | 17 | 7% | 8% |  |
-| 18 | 0.6% | 0.7% |  |
+| 18 | 0.7% | 0.7% |  |
 | 19 | 0% | 0% |  |
 
 
