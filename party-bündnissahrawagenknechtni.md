@@ -10,13 +10,13 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3.2% | 2.2–5.0% | 1.9–5.3% | 1.7–5.6% | 1.5–6.2% |
+| N/A | [Poll Average](average.html) | 3.3% | 2.2–5.0% | 2.0–5.3% | 1.8–5.6% | 1.5–6.1% |
 | [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 3.0% | 2.4–3.7% | 2.3–3.9% | 2.2–4.1% | 1.9–4.5% |
 | [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 4.8% | 4.0–5.7% | 3.8–6.0% | 3.6–6.2% | 3.3–6.8% |
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 4.0% | 3.5–4.6% | 3.3–4.8% | 3.2–5.0% | 3.0–5.3% |
 | [17–23 November 2026](2026-11-23-Forsa.html) | Forsa <br> RTL n-tv | 4.7% | 4.1–5.4% | 4.0–5.6% | 3.8–5.8% | 3.6–6.1% |
 | [16–20 November 2026](2026-11-20-INSAandYouGov.html) | INSA and YouGov | 3.0% | N/A | N/A | N/A | N/A |
-| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 4.1% | N/A | N/A | N/A | N/A |
+| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 4.1% | 3.4–5.0% | 3.2–5.2% | 3.0–5.4% | 2.7–5.9% |
 | [11–17 November 2026](2026-11-17-Verian.html) | Verian | 3.0% | 2.5–3.6% | 2.3–3.8% | 2.2–4.0% | 2.0–4.3% |
 | [13–16 November 2026](2026-11-16-YouGov.html) | YouGov | 2.0% | 1.6–2.5% | 1.5–2.7% | 1.4–2.8% | 1.3–3.0% |
 | [13–16 November 2026](2026-11-16-INSAandYouGov.html) | INSA and YouGov <br> BILD | 3.5% | 3.0–4.1% | 2.9–4.3% | 2.8–4.4% | 2.6–4.7% |
@@ -649,11 +649,11 @@ The following table shows the probability mass function per percentage block of 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
-| 0.5–1.5% | 0.8% | 100% |  |
-| 1.5–2.5% | 19% | 99.2% |  |
-| 2.5–3.5% | 44% | 80% | Median |
-| 3.5–4.5% | 18% | 36% |  |
-| 4.5–5.5% | 16% | 19% |  |
+| 0.5–1.5% | 0.7% | 100% |  |
+| 1.5–2.5% | 17% | 99.3% |  |
+| 2.5–3.5% | 40% | 83% | Median |
+| 3.5–4.5% | 23% | 42% |  |
+| 4.5–5.5% | 17% | 19% |  |
 | 5.5–6.5% | 3% | 3% |  |
 | 6.5–7.5% | 0.1% | 0.1% |  |
 | 7.5–8.5% | 0% | 0% |  |
@@ -667,13 +667,13 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3 | 2–5 | 2–5 | 2–5 | 1–6 |
+| N/A | [Poll Average](average.html) | 3 | 2–5 | 2–5 | 2–5 | 2–6 |
 | [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 3 | 2–3 | 2–4 | 2–4 | 2–4 |
 | [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 5 | 4–5 | 4–6 | 4–6 | 4–6 |
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 4 | 3–4 | 3–5 | 3–5 | 3–6 |
 | [17–23 November 2026](2026-11-23-Forsa.html) | Forsa <br> RTL n-tv | 4 | 4–5 | 4–5 | 4–5 | 3–6 |
 | [16–20 November 2026](2026-11-20-INSAandYouGov.html) | INSA and YouGov |  |  |  |  |  |
-| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung |  |  |  |  |  |
+| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 4 | 3–5 | 3–5 | 3–5 | 3–5 |
 | [11–17 November 2026](2026-11-17-Verian.html) | Verian | 3 | 2–3 | 2–4 | 2–4 | 2–4 |
 | [13–16 November 2026](2026-11-16-YouGov.html) | YouGov | 2 | 2 | 2–3 | 1–3 | 1–3 |
 | [13–16 November 2026](2026-11-16-INSAandYouGov.html) | INSA and YouGov <br> BILD | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
@@ -1308,12 +1308,12 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 0.6% | 100% |  |
-| 2 | 25% | 99.4% |  |
-| 3 | 41% | 75% | Median |
-| 4 | 17% | 33% |  |
-| 5 | 15% | 16% |  |
-| 6 | 2% | 2% |  |
+| 1 | 0.5% | 100% |  |
+| 2 | 22% | 99.5% |  |
+| 3 | 39% | 78% | Median |
+| 4 | 23% | 39% |  |
+| 5 | 14% | 16% |  |
+| 6 | 1.4% | 1.4% |  |
 | 7 | 0% | 0% |  |
 
 

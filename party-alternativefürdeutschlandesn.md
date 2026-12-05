@@ -10,13 +10,13 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 27.6% | 25.7–29.5% | 25.2–30.1% | 24.8–30.5% | 24.1–31.3% |
+| N/A | [Poll Average](average.html) | 27.4% | 25.4–29.4% | 24.9–30.0% | 24.5–30.4% | 23.6–31.3% |
 | [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 28.0% | 26.4–29.7% | 25.9–30.2% | 25.5–30.6% | 24.7–31.4% |
 | [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 28.0% | 26.3–29.8% | 25.8–30.4% | 25.4–30.8% | 24.6–31.7% |
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 28.0% | 26.7–29.3% | 26.4–29.7% | 26.1–30.0% | 25.5–30.7% |
 | [17–23 November 2026](2026-11-23-Forsa.html) | Forsa <br> RTL n-tv | 26.0% | 24.8–27.4% | 24.4–27.7% | 24.1–28.1% | 23.5–28.7% |
 | [16–20 November 2026](2026-11-20-INSAandYouGov.html) | INSA and YouGov | 28.0% | N/A | N/A | N/A | N/A |
-| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 26.0% | N/A | N/A | N/A | N/A |
+| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 26.0% | 24.3–27.8% | 23.9–28.3% | 23.5–28.8% | 22.7–29.6% |
 | [11–17 November 2026](2026-11-17-Verian.html) | Verian | 28.0% | 26.5–29.5% | 26.1–30.0% | 25.7–30.3% | 25.1–31.1% |
 | [13–16 November 2026](2026-11-16-YouGov.html) | YouGov | 29.0% | 27.6–30.4% | 27.3–30.8% | 26.9–31.2% | 26.3–31.8% |
 | [13–16 November 2026](2026-11-16-INSAandYouGov.html) | INSA and YouGov <br> BILD | 28.0% | 26.7–29.3% | 26.4–29.7% | 26.1–30.0% | 25.5–30.7% |
@@ -671,14 +671,14 @@ The following table shows the probability mass function per percentage block of 
 | 19.5–20.5% | 0% | 100% |  |
 | 20.5–21.5% | 0% | 100% |  |
 | 21.5–22.5% | 0% | 100% |  |
-| 22.5–23.5% | 0.1% | 100% |  |
-| 23.5–24.5% | 1.4% | 99.9% |  |
-| 24.5–25.5% | 7% | 98.5% |  |
-| 25.5–26.5% | 17% | 92% |  |
-| 26.5–27.5% | 25% | 75% |  |
-| 27.5–28.5% | 24% | 50% | Median |
-| 28.5–29.5% | 17% | 27% |  |
-| 29.5–30.5% | 7% | 10% |  |
+| 22.5–23.5% | 0.4% | 99.9% |  |
+| 23.5–24.5% | 2% | 99.5% |  |
+| 24.5–25.5% | 9% | 97% |  |
+| 25.5–26.5% | 18% | 88% |  |
+| 26.5–27.5% | 24% | 70% | Median |
+| 27.5–28.5% | 22% | 46% |  |
+| 28.5–29.5% | 15% | 24% |  |
+| 29.5–30.5% | 7% | 9% |  |
 | 30.5–31.5% | 2% | 2% |  |
 | 31.5–32.5% | 0.3% | 0.3% |  |
 | 32.5–33.5% | 0% | 0% |  |
@@ -692,13 +692,13 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 26 | 24–28 | 24–29 | 23–29 | 22–30 |
+| N/A | [Poll Average](average.html) | 26 | 24–28 | 24–29 | 23–29 | 22–29 |
 | [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 27 | 25–29 | 25–29 | 25–29 | 24–29 |
 | [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 27 | 25–27 | 25–29 | 25–29 | 24–31 |
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 26 | 25–28 | 25–28 | 25–28 | 24–30 |
 | [17–23 November 2026](2026-11-23-Forsa.html) | Forsa <br> RTL n-tv | 24 | 23–26 | 23–26 | 23–26 | 21–27 |
 | [16–20 November 2026](2026-11-20-INSAandYouGov.html) | INSA and YouGov |  |  |  |  |  |
-| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung |  |  |  |  |  |
+| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 25 | 23–27 | 22–27 | 22–27 | 20–29 |
 | [11–17 November 2026](2026-11-17-Verian.html) | Verian | 27 | 25–28 | 25–28 | 25–28 | 24–29 |
 | [13–16 November 2026](2026-11-16-YouGov.html) | YouGov | 28 | 27–29 | 26–29 | 26–29 | 25–30 |
 | [13–16 November 2026](2026-11-16-INSAandYouGov.html) | INSA and YouGov <br> BILD | 27 | 25–28 | 25–29 | 25–29 | 24–30 |
@@ -1352,17 +1352,17 @@ The following table shows the probability mass function per seat for the [poll a
 | 17 | 0% | 100% |  |
 | 18 | 0% | 100% |  |
 | 19 | 0% | 100% |  |
-| 20 | 0% | 100% |  |
-| 21 | 0.2% | 100% |  |
-| 22 | 0.3% | 99.8% |  |
-| 23 | 3% | 99.4% |  |
-| 24 | 10% | 97% |  |
-| 25 | 15% | 86% |  |
-| 26 | 23% | 71% | Median |
-| 27 | 25% | 48% |  |
-| 28 | 15% | 23% |  |
-| 29 | 8% | 9% |  |
-| 30 | 0.4% | 0.5% |  |
+| 20 | 0.1% | 100% |  |
+| 21 | 0.2% | 99.9% |  |
+| 22 | 1.0% | 99.7% |  |
+| 23 | 3% | 98.7% |  |
+| 24 | 11% | 96% |  |
+| 25 | 17% | 84% |  |
+| 26 | 22% | 67% | Median |
+| 27 | 24% | 45% |  |
+| 28 | 13% | 21% |  |
+| 29 | 7% | 8% |  |
+| 30 | 0.3% | 0.5% |  |
 | 31 | 0.1% | 0.1% |  |
 | 32 | 0% | 0% |  |
 

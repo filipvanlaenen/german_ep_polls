@@ -10,13 +10,13 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 15.4% | 13.8–16.8% | 13.4–17.2% | 13.0–17.6% | 12.3–18.2% |
+| N/A | [Poll Average](average.html) | 15.4% | 13.9–16.8% | 13.4–17.2% | 13.0–17.6% | 12.3–18.3% |
 | [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 14.0% | 12.8–15.4% | 12.5–15.8% | 12.2–16.1% | 11.6–16.8% |
 | [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 15.0% | 13.7–16.5% | 13.3–16.9% | 13.0–17.3% | 12.3–18.0% |
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 14.5% | 13.5–15.5% | 13.2–15.8% | 13.0–16.1% | 12.6–16.6% |
 | [17–23 November 2026](2026-11-23-Forsa.html) | Forsa <br> RTL n-tv | 16.0% | 15.0–17.1% | 14.7–17.5% | 14.4–17.7% | 13.9–18.3% |
 | [16–20 November 2026](2026-11-20-INSAandYouGov.html) | INSA and YouGov | 14.0% | N/A | N/A | N/A | N/A |
-| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 15.5% | N/A | N/A | N/A | N/A |
+| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 15.5% | 14.2–17.0% | 13.8–17.5% | 13.5–17.8% | 12.8–18.6% |
 | [11–17 November 2026](2026-11-17-Verian.html) | Verian | 15.0% | 13.9–16.3% | 13.5–16.6% | 13.3–16.9% | 12.7–17.6% |
 | [13–16 November 2026](2026-11-16-YouGov.html) | YouGov | 15.0% | 14.0–16.2% | 13.7–16.5% | 13.4–16.8% | 13.0–17.3% |
 | [13–16 November 2026](2026-11-16-INSAandYouGov.html) | INSA and YouGov <br> BILD | 15.0% | 14.0–16.1% | 13.7–16.4% | 13.5–16.6% | 13.0–17.2% |
@@ -660,14 +660,14 @@ The following table shows the probability mass function per percentage block of 
 | 8.5–9.5% | 0% | 100% |  |
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0.1% | 100% |  |
-| 11.5–12.5% | 0.9% | 99.9% |  |
-| 12.5–13.5% | 6% | 99.0% |  |
-| 13.5–14.5% | 18% | 93% |  |
-| 14.5–15.5% | 31% | 75% | Median |
+| 11.5–12.5% | 0.8% | 99.9% |  |
+| 12.5–13.5% | 5% | 99.1% |  |
+| 13.5–14.5% | 17% | 94% |  |
+| 14.5–15.5% | 31% | 76% | Median |
 | 15.5–16.5% | 30% | 45% |  |
-| 16.5–17.5% | 12% | 15% |  |
+| 16.5–17.5% | 13% | 15% |  |
 | 17.5–18.5% | 2% | 3% |  |
-| 18.5–19.5% | 0.2% | 0.2% |  |
+| 18.5–19.5% | 0.2% | 0.3% |  |
 | 19.5–20.5% | 0% | 0% |  |
 
 
@@ -685,7 +685,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 14 | 13–15 | 13–15 | 12–15 | 12–16 |
 | [17–23 November 2026](2026-11-23-Forsa.html) | Forsa <br> RTL n-tv | 16 | 14–17 | 14–17 | 14–17 | 13–18 |
 | [16–20 November 2026](2026-11-20-INSAandYouGov.html) | INSA and YouGov |  |  |  |  |  |
-| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung |  |  |  |  |  |
+| [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 15 | 13–17 | 13–17 | 12–17 | 12–17 |
 | [11–17 November 2026](2026-11-17-Verian.html) | Verian | 15 | 13–16 | 13–16 | 13–16 | 12–16 |
 | [13–16 November 2026](2026-11-16-YouGov.html) | YouGov | 14 | 13–15 | 13–16 | 13–16 | 13–17 |
 | [13–16 November 2026](2026-11-16-INSAandYouGov.html) | INSA and YouGov <br> BILD | 14 | 14–15 | 13–16 | 13–16 | 12–16 |
@@ -1330,14 +1330,14 @@ The following table shows the probability mass function per seat for the [poll a
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
-| 11 | 0.3% | 100% |  |
+| 11 | 0.2% | 100% |  |
 | 12 | 7% | 99.7% |  |
-| 13 | 12% | 93% |  |
-| 14 | 26% | 81% |  |
-| 15 | 31% | 55% | Median |
-| 16 | 16% | 24% |  |
-| 17 | 7% | 8% |  |
-| 18 | 0.7% | 0.7% |  |
+| 13 | 11% | 93% |  |
+| 14 | 26% | 82% |  |
+| 15 | 29% | 56% | Median |
+| 16 | 18% | 26% |  |
+| 17 | 8% | 8% |  |
+| 18 | 0.6% | 0.6% |  |
 | 19 | 0% | 0% |  |
 
 
