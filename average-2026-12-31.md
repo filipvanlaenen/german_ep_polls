@@ -9,15 +9,16 @@ The table below lists the polls on which the average is based. They are the most
 | Period     | Polling firm/Commissioner(s) | LINKE | Tierschutz | GRÜNEN | Volt | PIRATEN | SPD | FDP | FW | PDF | CDU | CSU | FAMILIE | ÖDP | AfD | PARTEI | BSW | dieBasis |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
-| N/A | Poll Average | 9–12% <br> 8–12 | 1–2% <br> 0–2 | 13–18% <br> 12–17 | 0–2% <br> 0–1 | N/A <br> N/A | 12–17% <br> 11–16 | 2–6% <br> 2–6 | 1–3% <br> 1–3 | N/A <br> N/A | 14–19% <br> 13–17 | 3–6% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 24–30% <br> 23–29 | 0–1% <br> 0–1 | 2–6% <br> 2–5 | 0–1% <br> 0–1 |
-| [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 8–12% <br> 8–11 | 1–2% <br> 1–2 | 12–16% <br> 12–15 | 1–2% <br> 0–2 | N/A <br> N/A | 13–17% <br> 12–16 | 3–5% <br> 3–5 | 1–3% <br> 1–3 | N/A <br> N/A | 14–18% <br> 14–17 | 3–6% <br> 3–6 | N/A <br> N/A | N/A <br> N/A | 25–31% <br> 25–29 | 0–1% <br> 0–1 | 2–4% <br> 2–4 | 0–1% <br> 0–1 |
+| N/A | Poll Average | 8–12% <br> 7–11 | 0–2% <br> 0–2 | 13–18% <br> 13–17 | 0–1% <br> 0–1 | N/A <br> N/A | 12–17% <br> 11–16 | 2–6% <br> 2–6 | 1–3% <br> 1–3 | N/A <br> N/A | 14–19% <br> 13–17 | 3–6% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 24–31% <br> 24–29 | 0–1% <br> 0–1 | 2–6% <br> 2–6 | 0–1% <br> 0 |
+| [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 9–13% <br> 9–12 | 1–2% <br> 1–2 | 14–18% <br> 13–17 | 0–1% <br> 0–1 | N/A <br> N/A | 11–15% <br> 11–14 | 2–4% <br> 2–4 | 1–2% <br> 1–2 | N/A <br> N/A | 14–18% <br> 14–17 | 3–5% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 25–29% <br> 23–28 | 0–1% <br> 0–1 | 4–7% <br> 4–6 | 0–1% <br> 0–1 |
+| [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 8–11% <br> 7–10 | 1% <br> 1 | 12–16% <br> 12–15 | 0–1% <br> 0–1 | N/A <br> N/A | 14–18% <br> 14–16 | 4–6% <br> 4–6 | 1–2% <br> 1–2 | N/A <br> N/A | 13–17% <br> 12–16 | 3–5% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 27–31% <br> 26–30 | 0–1% <br> 0–1 | 3–5% <br> 3–5 | 0% <br> 0 |
+| [27–30 November 2026](2026-11-30-INSAandYouGov.html) | INSA and YouGov <br> BILD | 8–11% <br> 8–10 | 1–2% <br> 1–2 | 13–16% <br> 13–15 | 1–2% <br> 1–2 | N/A <br> N/A | 13–16% <br> 13–14 | 4–5% <br> 4–5 | 2–3% <br> 2 | N/A <br> N/A | 14–17% <br> 14–16 | 3–5% <br> 4–5 | N/A <br> N/A | N/A <br> N/A | 26–30% <br> 26–28 | 0–1% <br> 1 | 2–4% <br> 3 | 0–1% <br> 0 |
+| [24–30 November 2026](2026-11-30-Forsa.html) | Forsa <br> RTL n-tv | 10–13% <br> 9–11 | 1% <br> 1–2 | 14–18% <br> 14–17 | 0–1% <br> 0–1 | N/A <br> N/A | 12–15% <br> 11–14 | 3–5% <br> 3–5 | 1–2% <br> 1–2 | N/A <br> N/A | 15–18% <br> 15–17 | 4–5% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 24–28% <br> 23–26 | 0–1% <br> 0–1 | 4–6% <br> 4–5 | 0% <br> 0 |
 | [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 8–12% <br> 8–12 | 1–2% <br> 1 | 13–17% <br> 12–16 | 0–1% <br> 0–1 | N/A <br> N/A | 12–16% <br> 12–15 | 2–4% <br> 2–4 | 1–2% <br> 1–2 | N/A <br> N/A | 14–19% <br> 14–18 | 3–6% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 25–31% <br> 25–29 | 0–1% <br> 0–1 | 4–6% <br> 4–6 | 0–1% <br> 0 |
-| [17–23 November 2026](2026-11-23-Forsa.html) | Forsa <br> RTL n-tv | 10–12% <br> 9–12 | 1% <br> 1 | 14–18% <br> 14–17 | 0–1% <br> 0–1 | N/A <br> N/A | 12–15% <br> 11–14 | 3–5% <br> 3–5 | 1–2% <br> 1–2 | N/A <br> N/A | 15–18% <br> 14–18 | 4–5% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 24–28% <br> 23–26 | 0–1% <br> 0–1 | 4–6% <br> 4–5 | 0% <br> 0 |
 | [5–18 November 2026](2026-11-18-Allensbach.html) | Allensbach <br> Frankfurter Allgemeine Zeitung | 8–12% <br> 8–12 | 0–1% <br> 0–1 | 13–18% <br> 12–17 | 0–1% <br> 0–1 | N/A <br> N/A | 13–17% <br> 12–17 | 3–5% <br> 2–5 | 1–2% <br> 1–2 | N/A <br> N/A | 15–20% <br> 14–18 | 4–6% <br> 3–6 | N/A <br> N/A | N/A <br> N/A | 23–29% <br> 22–27 | 0–1% <br> 0–1 | 3–5% <br> 3–5 | 0–1% <br> 0–1 |
 | [11–17 November 2026](2026-11-17-Verian.html) | Verian | 9–12% <br> 8–11 | 1–2% <br> 1–2 | 13–17% <br> 13–16 | 1–2% <br> 1 | N/A <br> N/A | 12–16% <br> 12–15 | 3–5% <br> 3–5 | 1–3% <br> 1–3 | N/A <br> N/A | 14–18% <br> 13–17 | 3–5% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 26–30% <br> 25–28 | 0–1% <br> 0–1 | 2–4% <br> 2–4 | 0–1% <br> 0–1 |
 | [13–16 November 2026](2026-11-16-YouGov.html) | YouGov | 9–11% <br> 8–11 | 1–2% <br> 1–2 | 13–17% <br> 13–16 | 0–1% <br> 0–1 | N/A <br> N/A | 13–17% <br> 13–16 | 4–6% <br> 4–6 | 1–2% <br> 1–2 | N/A <br> N/A | 13–17% <br> 13–16 | 3–5% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 27–31% <br> 26–29 | 0–1% <br> 0–1 | 1–3% <br> 1–3 | 0–1% <br> 0 |
 | [4–8 November 2026](2026-11-08-Ipsos.html) | Ipsos | 9–11% <br> 8–11 | 1–2% <br> 1–2 | 14–18% <br> 14–17 | 0–1% <br> 0–1 | N/A <br> N/A | 13–16% <br> 12–15 | 4–6% <br> 4–6 | 1–2% <br> 1–2 | N/A <br> N/A | 14–17% <br> 13–17 | 3–5% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 25–29% <br> 24–27 | 0–1% <br> 0–1 | 2–4% <br> 2–4 | 0–1% <br> 0 |
-| [2–4 November 2026](2026-11-04-Infratestdimap.html) | Infratest dimap <br> ARD | 9–13% <br> 9–13 | 1–2% <br> 1–2 | 14–18% <br> 14–18 | 1–2% <br> 1–2 | N/A <br> N/A | 11–15% <br> 11–14 | 2–4% <br> 2–4 | 2–3% <br> 2–3 | N/A <br> N/A | 14–18% <br> 13–17 | 3–5% <br> 3–5 | N/A <br> N/A | N/A <br> N/A | 25–29% <br> 23–28 | 0–1% <br> 0–2 | 2–4% <br> 2–4 | 0–1% <br> 0–1 |
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 
 Only polls for which at least the sample size has been published are included in the table above.
@@ -53,23 +54,23 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#die-linke-(gue/ngl)">Die Linke (GUE/NGL)</a> | 0.0% | 10.3% | 9.2–11.5% |8.9–11.9% | 8.6–12.2% | 8.1–12.9% |
-| <a href="#partei-mensch-klima-tierschutz-(gue/ngl)">Partei Mensch Klima Tierschutz (GUE/NGL)</a> | 0.0% | 1.1% | 0.7–1.6% |0.6–1.8% | 0.6–2.0% | 0.4–2.3% |
-| <a href="#bündnis-90/die-grünen-(greens/efa)">Bündnis 90/Die Grünen (Greens/EFA)</a> | 0.0% | 15.4% | 13.9–16.8% |13.4–17.2% | 13.0–17.6% | 12.3–18.3% |
-| <a href="#volt-europa-(greens/efa)">Volt Europa (Greens/EFA)</a> | 0.0% | 0.8% | 0.5–1.3% |0.4–1.4% | 0.4–1.5% | 0.3–1.8% |
+| <a href="#die-linke-(gue/ngl)">Die Linke (GUE/NGL)</a> | 0.0% | 10.1% | 8.9–11.4% |8.6–11.8% | 8.3–12.1% | 7.8–12.7% |
+| <a href="#partei-mensch-klima-tierschutz-(gue/ngl)">Partei Mensch Klima Tierschutz (GUE/NGL)</a> | 0.0% | 1.1% | 0.7–1.5% |0.6–1.7% | 0.5–1.8% | 0.4–2.0% |
+| <a href="#bündnis-90/die-grünen-(greens/efa)">Bündnis 90/Die Grünen (Greens/EFA)</a> | 0.0% | 15.3% | 13.8–16.7% |13.4–17.2% | 13.1–17.5% | 12.4–18.2% |
+| <a href="#volt-europa-(greens/efa)">Volt Europa (Greens/EFA)</a> | 0.0% | 0.8% | 0.5–1.2% |0.4–1.3% | 0.4–1.4% | 0.3–1.6% |
 | <a href="#piratenpartei-deutschland-(greens/efa)">Piratenpartei Deutschland (Greens/EFA)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#sozialdemokratische-partei-deutschlands-(s&d)">Sozialdemokratische Partei Deutschlands (S&D)</a> | 0.0% | 14.2% | 12.6–15.8% |12.2–16.2% | 11.9–16.6% | 11.3–17.4% |
-| <a href="#freie-demokratische-partei-(re)">Freie Demokratische Partei (RE)</a> | 0.0% | 4.0% | 2.8–5.2% |2.6–5.5% | 2.4–5.7% | 2.1–6.1% |
-| <a href="#freie-wähler-(re)">Freie Wähler (RE)</a> | 0.0% | 1.7% | 1.2–2.5% |1.1–2.7% | 1.0–2.9% | 0.8–3.2% |
+| <a href="#sozialdemokratische-partei-deutschlands-(s&d)">Sozialdemokratische Partei Deutschlands (S&D)</a> | 0.0% | 14.3% | 12.7–16.0% |12.3–16.5% | 12.0–17.0% | 11.4–17.8% |
+| <a href="#freie-demokratische-partei-(re)">Freie Demokratische Partei (RE)</a> | 0.0% | 4.2% | 2.9–5.3% |2.7–5.6% | 2.5–5.8% | 2.1–6.3% |
+| <a href="#freie-wähler-(re)">Freie Wähler (RE)</a> | 0.0% | 1.7% | 1.2–2.3% |1.0–2.5% | 0.9–2.7% | 0.8–3.0% |
 | <a href="#partei-des-fortschritts-(re)">Partei des Fortschritts (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#christlich-demokratische-union-deutschlands-(epp)">Christlich Demokratische Union Deutschlands (EPP)</a> | 0.0% | 16.1% | 14.7–17.7% |14.3–18.2% | 14.0–18.7% | 13.4–19.7% |
-| <a href="#christlich-soziale-union-in-bayern-(epp)">Christlich-Soziale Union in Bayern (EPP)</a> | 0.0% | 4.3% | 3.7–5.1% |3.5–5.4% | 3.3–5.6% | 3.0–6.1% |
+| <a href="#christlich-demokratische-union-deutschlands-(epp)">Christlich Demokratische Union Deutschlands (EPP)</a> | 0.0% | 15.9% | 14.5–17.6% |14.1–18.1% | 13.8–18.6% | 13.2–19.6% |
+| <a href="#christlich-soziale-union-in-bayern-(epp)">Christlich-Soziale Union in Bayern (EPP)</a> | 0.0% | 4.3% | 3.6–5.0% |3.4–5.3% | 3.3–5.5% | 3.0–6.0% |
 | <a href="#familienpartei-deutschlands-(epp)">Familienpartei Deutschlands (EPP)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#ökologisch-demokratische-partei-(epp)">Ökologisch-Demokratische Partei (EPP)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#alternative-für-deutschland-(esn)">Alternative für Deutschland (ESN)</a> | 0.0% | 27.4% | 25.4–29.4% |24.9–30.0% | 24.5–30.4% | 23.6–31.3% |
-| <a href="#die-partei-(ni)">Die PARTEI (NI)</a> | 0.0% | 0.6% | 0.3–1.0% |0.3–1.1% | 0.2–1.2% | 0.2–1.4% |
-| <a href="#bündnis-sahra-wagenknecht-(ni)">Bündnis Sahra Wagenknecht (NI)</a> | 0.0% | 3.3% | 2.2–5.0% |2.0–5.3% | 1.8–5.6% | 1.5–6.1% |
-| <a href="#basisdemokratische-partei-deutschland-(*)">Basisdemokratische Partei Deutschland (*)</a> | 0.0% | 0.2% | 0.1–0.4% |0.1–0.5% | 0.1–0.6% | 0.0–0.8% |
+| <a href="#alternative-für-deutschland-(esn)">Alternative für Deutschland (ESN)</a> | 0.0% | 27.6% | 25.5–29.6% |25.0–30.1% | 24.5–30.6% | 23.6–31.4% |
+| <a href="#die-partei-(ni)">Die PARTEI (NI)</a> | 0.0% | 0.6% | 0.3–0.9% |0.3–1.0% | 0.2–1.1% | 0.2–1.3% |
+| <a href="#bündnis-sahra-wagenknecht-(ni)">Bündnis Sahra Wagenknecht (NI)</a> | 0.0% | 3.8% | 2.3–5.3% |2.0–5.7% | 1.8–5.9% | 1.5–6.5% |
+| <a href="#basisdemokratische-partei-deutschland-(*)">Basisdemokratische Partei Deutschland (*)</a> | 0.0% | 0.2% | 0.1–0.4% |0.1–0.5% | 0.1–0.6% | 0.0–0.7% |
 
 ### Sozialdemokratische Partei Deutschlands (S&D)
 
@@ -88,15 +89,16 @@ Only polls for which at least the sample size has been published are included in
 | 7.5–8.5% | 0% | 100% |  |
 | 8.5–9.5% | 0% | 100% |  |
 | 9.5–10.5% | 0% | 100% |  |
-| 10.5–11.5% | 1.0% | 100% |  |
-| 11.5–12.5% | 8% | 99.0% |  |
-| 12.5–13.5% | 22% | 91% |  |
-| 13.5–14.5% | 31% | 69% | Median |
-| 14.5–15.5% | 24% | 38% |  |
-| 15.5–16.5% | 11% | 14% |  |
-| 16.5–17.5% | 3% | 3% |  |
-| 17.5–18.5% | 0.3% | 0.4% |  |
-| 18.5–19.5% | 0% | 0% |  |
+| 10.5–11.5% | 0.9% | 100% |  |
+| 11.5–12.5% | 7% | 99.1% |  |
+| 12.5–13.5% | 21% | 92% |  |
+| 13.5–14.5% | 30% | 71% | Median |
+| 14.5–15.5% | 24% | 42% |  |
+| 15.5–16.5% | 13% | 18% |  |
+| 16.5–17.5% | 4% | 5% |  |
+| 17.5–18.5% | 0.8% | 0.8% |  |
+| 18.5–19.5% | 0.1% | 0.1% |  |
+| 19.5–20.5% | 0% | 0% |  |
 
 ### Die PARTEI (NI)
 
@@ -104,9 +106,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 41% | 100% | Last Result |
-| 0.5–1.5% | 59% | 59% | Median |
-| 1.5–2.5% | 0.2% | 0.2% |  |
+| 0.0–0.5% | 48% | 100% | Last Result |
+| 0.5–1.5% | 52% | 52% | Median |
+| 1.5–2.5% | 0% | 0% |  |
 | 2.5–3.5% | 0% | 0% |  |
 
 ### Partei Mensch Klima Tierschutz (GUE/NGL)
@@ -115,11 +117,10 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 2% | 100% | Last Result |
-| 0.5–1.5% | 84% | 98% | Median |
-| 1.5–2.5% | 13% | 14% |  |
-| 2.5–3.5% | 0.1% | 0.1% |  |
-| 3.5–4.5% | 0% | 0% |  |
+| 0.0–0.5% | 3% | 100% | Last Result |
+| 0.5–1.5% | 88% | 97% | Median |
+| 1.5–2.5% | 9% | 9% |  |
+| 2.5–3.5% | 0% | 0% |  |
 
 ### Basisdemokratische Partei Deutschland (*)
 
@@ -127,8 +128,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 96% | 100% | Last Result, Median |
-| 0.5–1.5% | 4% | 4% |  |
+| 0.0–0.5% | 97% | 100% | Last Result, Median |
+| 0.5–1.5% | 3% | 3% |  |
 | 1.5–2.5% | 0% | 0% |  |
 
 ### Alternative für Deutschland (ESN)
@@ -160,16 +161,16 @@ Only polls for which at least the sample size has been published are included in
 | 19.5–20.5% | 0% | 100% |  |
 | 20.5–21.5% | 0% | 100% |  |
 | 21.5–22.5% | 0% | 100% |  |
-| 22.5–23.5% | 0.4% | 99.9% |  |
-| 23.5–24.5% | 2% | 99.5% |  |
-| 24.5–25.5% | 9% | 97% |  |
-| 25.5–26.5% | 18% | 88% |  |
-| 26.5–27.5% | 24% | 70% | Median |
-| 27.5–28.5% | 22% | 46% |  |
-| 28.5–29.5% | 15% | 24% |  |
-| 29.5–30.5% | 7% | 9% |  |
-| 30.5–31.5% | 2% | 2% |  |
-| 31.5–32.5% | 0.3% | 0.3% |  |
+| 22.5–23.5% | 0.4% | 100% |  |
+| 23.5–24.5% | 2% | 99.6% |  |
+| 24.5–25.5% | 7% | 97% |  |
+| 25.5–26.5% | 16% | 90% |  |
+| 26.5–27.5% | 23% | 74% |  |
+| 27.5–28.5% | 23% | 51% | Median |
+| 28.5–29.5% | 17% | 28% |  |
+| 29.5–30.5% | 8% | 11% |  |
+| 30.5–31.5% | 2% | 3% |  |
+| 31.5–32.5% | 0.3% | 0.4% |  |
 | 32.5–33.5% | 0% | 0% |  |
 
 ### Bündnis Sahra Wagenknecht (NI)
@@ -179,13 +180,13 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
-| 0.5–1.5% | 0.7% | 100% |  |
-| 1.5–2.5% | 17% | 99.3% |  |
-| 2.5–3.5% | 40% | 83% | Median |
-| 3.5–4.5% | 23% | 42% |  |
-| 4.5–5.5% | 17% | 19% |  |
-| 5.5–6.5% | 3% | 3% |  |
-| 6.5–7.5% | 0.1% | 0.1% |  |
+| 0.5–1.5% | 0.6% | 100% |  |
+| 1.5–2.5% | 13% | 99.4% |  |
+| 2.5–3.5% | 31% | 86% |  |
+| 3.5–4.5% | 26% | 55% | Median |
+| 4.5–5.5% | 23% | 29% |  |
+| 5.5–6.5% | 6% | 6% |  |
+| 6.5–7.5% | 0.4% | 0.4% |  |
 | 7.5–8.5% | 0% | 0% |  |
 
 ### Die Linke (GUE/NGL)
@@ -201,15 +202,14 @@ Only polls for which at least the sample size has been published are included in
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
 | 5.5–6.5% | 0% | 100% |  |
-| 6.5–7.5% | 0% | 100% |  |
-| 7.5–8.5% | 2% | 100% |  |
-| 8.5–9.5% | 18% | 98% |  |
-| 9.5–10.5% | 41% | 79% | Median |
-| 10.5–11.5% | 29% | 39% |  |
-| 11.5–12.5% | 8% | 10% |  |
-| 12.5–13.5% | 1.1% | 1.1% |  |
-| 13.5–14.5% | 0.1% | 0.1% |  |
-| 14.5–15.5% | 0% | 0% |  |
+| 6.5–7.5% | 0.2% | 100% |  |
+| 7.5–8.5% | 5% | 99.8% |  |
+| 8.5–9.5% | 24% | 95% |  |
+| 9.5–10.5% | 38% | 71% | Median |
+| 10.5–11.5% | 24% | 32% |  |
+| 11.5–12.5% | 7% | 8% |  |
+| 12.5–13.5% | 0.8% | 0.9% |  |
+| 13.5–14.5% | 0% | 0% |  |
 
 ### Christlich Demokratische Union Deutschlands (EPP)
 
@@ -230,14 +230,14 @@ Only polls for which at least the sample size has been published are included in
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
-| 12.5–13.5% | 0.8% | 100% |  |
-| 13.5–14.5% | 8% | 99.2% |  |
-| 14.5–15.5% | 24% | 92% |  |
-| 15.5–16.5% | 33% | 68% | Median |
-| 16.5–17.5% | 22% | 34% |  |
-| 17.5–18.5% | 9% | 12% |  |
-| 18.5–19.5% | 3% | 3% |  |
-| 19.5–20.5% | 0.5% | 0.6% |  |
+| 12.5–13.5% | 1.2% | 100% |  |
+| 13.5–14.5% | 10% | 98.8% |  |
+| 14.5–15.5% | 28% | 89% |  |
+| 15.5–16.5% | 32% | 61% | Median |
+| 16.5–17.5% | 19% | 29% |  |
+| 17.5–18.5% | 8% | 10% |  |
+| 18.5–19.5% | 2% | 3% |  |
+| 19.5–20.5% | 0.5% | 0.5% |  |
 | 20.5–21.5% | 0.1% | 0.1% |  |
 | 21.5–22.5% | 0% | 0% |  |
 
@@ -250,10 +250,10 @@ Only polls for which at least the sample size has been published are included in
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
 | 1.5–2.5% | 0% | 100% |  |
-| 2.5–3.5% | 7% | 100% |  |
-| 3.5–4.5% | 59% | 93% | Median |
-| 4.5–5.5% | 32% | 35% |  |
-| 5.5–6.5% | 3% | 3% |  |
+| 2.5–3.5% | 8% | 100% |  |
+| 3.5–4.5% | 62% | 92% | Median |
+| 4.5–5.5% | 28% | 30% |  |
+| 5.5–6.5% | 2% | 2% |  |
 | 6.5–7.5% | 0.1% | 0.1% |  |
 | 7.5–8.5% | 0% | 0% |  |
 
@@ -274,15 +274,15 @@ Only polls for which at least the sample size has been published are included in
 | 7.5–8.5% | 0% | 100% |  |
 | 8.5–9.5% | 0% | 100% |  |
 | 9.5–10.5% | 0% | 100% |  |
-| 10.5–11.5% | 0.1% | 100% |  |
-| 11.5–12.5% | 0.8% | 99.9% |  |
-| 12.5–13.5% | 5% | 99.1% |  |
-| 13.5–14.5% | 17% | 94% |  |
-| 14.5–15.5% | 31% | 76% | Median |
-| 15.5–16.5% | 30% | 45% |  |
-| 16.5–17.5% | 13% | 15% |  |
-| 17.5–18.5% | 2% | 3% |  |
-| 18.5–19.5% | 0.2% | 0.3% |  |
+| 10.5–11.5% | 0% | 100% |  |
+| 11.5–12.5% | 0.7% | 100% |  |
+| 12.5–13.5% | 6% | 99.3% |  |
+| 13.5–14.5% | 21% | 93% |  |
+| 14.5–15.5% | 32% | 73% | Median |
+| 15.5–16.5% | 27% | 41% |  |
+| 16.5–17.5% | 11% | 13% |  |
+| 17.5–18.5% | 2% | 2% |  |
+| 18.5–19.5% | 0.2% | 0.2% |  |
 | 19.5–20.5% | 0% | 0% |  |
 
 ### Freie Wähler (RE)
@@ -292,11 +292,10 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
-| 0.5–1.5% | 34% | 100% |  |
-| 1.5–2.5% | 58% | 66% | Median |
-| 2.5–3.5% | 7% | 8% |  |
-| 3.5–4.5% | 0.1% | 0.1% |  |
-| 4.5–5.5% | 0% | 0% |  |
+| 0.5–1.5% | 41% | 100% |  |
+| 1.5–2.5% | 55% | 59% | Median |
+| 2.5–3.5% | 4% | 4% |  |
+| 3.5–4.5% | 0% | 0% |  |
 
 ### Volt Europa (Greens/EFA)
 
@@ -304,9 +303,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 12% | 100% | Last Result |
-| 0.5–1.5% | 86% | 88% | Median |
-| 1.5–2.5% | 2% | 2% |  |
+| 0.0–0.5% | 14% | 100% | Last Result |
+| 0.5–1.5% | 85% | 86% | Median |
+| 1.5–2.5% | 1.0% | 1.0% |  |
 | 2.5–3.5% | 0% | 0% |  |
 
 ### Freie Demokratische Partei (RE)
@@ -317,11 +316,11 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 4% | 100% |  |
-| 2.5–3.5% | 29% | 96% |  |
-| 3.5–4.5% | 39% | 67% | Median |
-| 4.5–5.5% | 24% | 28% |  |
-| 5.5–6.5% | 4% | 4% |  |
+| 1.5–2.5% | 3% | 100% |  |
+| 2.5–3.5% | 24% | 97% |  |
+| 3.5–4.5% | 36% | 72% | Median |
+| 4.5–5.5% | 31% | 37% |  |
+| 5.5–6.5% | 6% | 6% |  |
 | 6.5–7.5% | 0.1% | 0.1% |  |
 | 7.5–8.5% | 0% | 0% |  |
 
@@ -336,23 +335,23 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#die-linke-(gue/ngl)">Die Linke (GUE/NGL)</a> | 0 | 10 | 9–11 |8–11 | 8–12 | 8–13 |
-| <a href="#partei-mensch-klima-tierschutz-(gue/ngl)">Partei Mensch Klima Tierschutz (GUE/NGL)</a> | 0 | 1 | 1–2 |1–2 | 0–2 | 0–2 |
-| <a href="#bündnis-90/die-grünen-(greens/efa)">Bündnis 90/Die Grünen (Greens/EFA)</a> | 0 | 15 | 13–16 |12–17 | 12–17 | 12–18 |
-| <a href="#volt-europa-(greens/efa)">Volt Europa (Greens/EFA)</a> | 0 | 1 | 1 |0–1 | 0–1 | 0–2 |
+| <a href="#die-linke-(gue/ngl)">Die Linke (GUE/NGL)</a> | 0 | 9 | 8–11 |8–11 | 7–11 | 7–12 |
+| <a href="#partei-mensch-klima-tierschutz-(gue/ngl)">Partei Mensch Klima Tierschutz (GUE/NGL)</a> | 0 | 1 | 1 |1–2 | 0–2 | 0–2 |
+| <a href="#bündnis-90/die-grünen-(greens/efa)">Bündnis 90/Die Grünen (Greens/EFA)</a> | 0 | 15 | 13–16 |13–16 | 13–17 | 12–17 |
+| <a href="#volt-europa-(greens/efa)">Volt Europa (Greens/EFA)</a> | 0 | 1 | 0–1 |0–1 | 0–1 | 0–2 |
 | <a href="#piratenpartei-deutschland-(greens/efa)">Piratenpartei Deutschland (Greens/EFA)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#sozialdemokratische-partei-deutschlands-(s&d)">Sozialdemokratische Partei Deutschlands (S&D)</a> | 0 | 14 | 12–16 |12–16 | 11–16 | 11–17 |
-| <a href="#freie-demokratische-partei-(re)">Freie Demokratische Partei (RE)</a> | 0 | 4 | 3–5 |3–5 | 2–6 | 2–6 |
-| <a href="#freie-wähler-(re)">Freie Wähler (RE)</a> | 0 | 2 | 1–2 |1–3 | 1–3 | 1–3 |
+| <a href="#freie-demokratische-partei-(re)">Freie Demokratische Partei (RE)</a> | 0 | 4 | 3–5 |2–5 | 2–6 | 2–6 |
+| <a href="#freie-wähler-(re)">Freie Wähler (RE)</a> | 0 | 2 | 1–2 |1–2 | 1–3 | 1–3 |
 | <a href="#partei-des-fortschritts-(re)">Partei des Fortschritts (RE)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
-| <a href="#christlich-demokratische-union-deutschlands-(epp)">Christlich Demokratische Union Deutschlands (EPP)</a> | 0 | 15 | 14–16 |14–17 | 13–17 | 13–18 |
+| <a href="#christlich-demokratische-union-deutschlands-(epp)">Christlich Demokratische Union Deutschlands (EPP)</a> | 0 | 15 | 14–16 |14–17 | 13–17 | 12–18 |
 | <a href="#christlich-soziale-union-in-bayern-(epp)">Christlich-Soziale Union in Bayern (EPP)</a> | 0 | 4 | 3–5 |3–5 | 3–5 | 3–6 |
 | <a href="#familienpartei-deutschlands-(epp)">Familienpartei Deutschlands (EPP)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#ökologisch-demokratische-partei-(epp)">Ökologisch-Demokratische Partei (EPP)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
-| <a href="#alternative-für-deutschland-(esn)">Alternative für Deutschland (ESN)</a> | 0 | 26 | 24–28 |24–29 | 23–29 | 22–29 |
-| <a href="#die-partei-(ni)">Die PARTEI (NI)</a> | 0 | 1 | 0–1 |0–1 | 0–1 | 0–2 |
-| <a href="#bündnis-sahra-wagenknecht-(ni)">Bündnis Sahra Wagenknecht (NI)</a> | 0 | 3 | 2–5 |2–5 | 2–5 | 2–6 |
-| <a href="#basisdemokratische-partei-deutschland-(*)">Basisdemokratische Partei Deutschland (*)</a> | 0 | 0 | 0 |0 | 0–1 | 0–1 |
+| <a href="#alternative-für-deutschland-(esn)">Alternative für Deutschland (ESN)</a> | 0 | 27 | 25–28 |24–29 | 24–29 | 22–30 |
+| <a href="#die-partei-(ni)">Die PARTEI (NI)</a> | 0 | 1 | 0–1 |0–1 | 0–1 | 0–1 |
+| <a href="#bündnis-sahra-wagenknecht-(ni)">Bündnis Sahra Wagenknecht (NI)</a> | 0 | 3 | 2–5 |2–5 | 2–6 | 2–6 |
+| <a href="#basisdemokratische-partei-deutschland-(*)">Basisdemokratische Partei Deutschland (*)</a> | 0 | 0 | 0 |0 | 0 | 0–1 |
 
 ### Die Linke (GUE/NGL)
 
@@ -369,13 +368,13 @@ Only polls for which at least the sample size has been published are included in
 | 4 | 0% | 100% |  |
 | 5 | 0% | 100% |  |
 | 6 | 0% | 100% |  |
-| 7 | 0.3% | 100% |  |
-| 8 | 7% | 99.7% |  |
-| 9 | 38% | 93% |  |
-| 10 | 37% | 55% | Median |
-| 11 | 15% | 18% |  |
-| 12 | 2% | 3% |  |
-| 13 | 0.9% | 1.0% |  |
+| 7 | 3% | 100% |  |
+| 8 | 10% | 97% |  |
+| 9 | 40% | 87% | Median |
+| 10 | 27% | 47% |  |
+| 11 | 18% | 20% |  |
+| 12 | 2% | 2% |  |
+| 13 | 0.3% | 0.3% |  |
 | 14 | 0% | 0% |  |
 
 ### Partei Mensch Klima Tierschutz (GUE/NGL)
@@ -387,8 +386,8 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 4% | 100% | Last Result |
-| 1 | 85% | 96% | Median |
-| 2 | 11% | 11% |  |
+| 1 | 91% | 96% | Median |
+| 2 | 5% | 5% |  |
 | 3 | 0% | 0% |  |
 
 ### Bündnis 90/Die Grünen (Greens/EFA)
@@ -410,14 +409,14 @@ Only polls for which at least the sample size has been published are included in
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
-| 11 | 0.2% | 100% |  |
-| 12 | 7% | 99.7% |  |
-| 13 | 11% | 93% |  |
-| 14 | 26% | 82% |  |
-| 15 | 29% | 56% | Median |
-| 16 | 18% | 26% |  |
-| 17 | 8% | 8% |  |
-| 18 | 0.6% | 0.6% |  |
+| 11 | 0.1% | 100% |  |
+| 12 | 2% | 99.9% |  |
+| 13 | 12% | 98% |  |
+| 14 | 35% | 86% |  |
+| 15 | 27% | 51% | Median |
+| 16 | 20% | 24% |  |
+| 17 | 4% | 4% |  |
+| 18 | 0.2% | 0.2% |  |
 | 19 | 0% | 0% |  |
 
 ### Volt Europa (Greens/EFA)
@@ -428,9 +427,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 9% | 100% | Last Result |
-| 1 | 89% | 91% | Median |
-| 2 | 2% | 2% |  |
+| 0 | 15% | 100% | Last Result |
+| 1 | 85% | 85% | Median |
+| 2 | 0.7% | 0.7% |  |
 | 3 | 0% | 0% |  |
 
 ### Piratenpartei Deutschland (Greens/EFA)
@@ -457,14 +456,14 @@ Only polls for which at least the sample size has been published are included in
 | 7 | 0% | 100% |  |
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
-| 10 | 0.2% | 100% |  |
-| 11 | 3% | 99.8% |  |
+| 10 | 0% | 100% |  |
+| 11 | 4% | 100% |  |
 | 12 | 12% | 96% |  |
-| 13 | 28% | 85% |  |
-| 14 | 37% | 57% | Median |
-| 15 | 8% | 20% |  |
-| 16 | 12% | 12% |  |
-| 17 | 0.3% | 0.6% |  |
+| 13 | 32% | 85% |  |
+| 14 | 30% | 53% | Median |
+| 15 | 8% | 22% |  |
+| 16 | 14% | 14% |  |
+| 17 | 0.3% | 0.5% |  |
 | 18 | 0.2% | 0.2% |  |
 | 19 | 0% | 0% |  |
 
@@ -478,11 +477,11 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 3% | 100% |  |
-| 3 | 31% | 97% |  |
-| 4 | 44% | 66% | Median |
-| 5 | 19% | 22% |  |
-| 6 | 3% | 3% |  |
+| 2 | 7% | 100% |  |
+| 3 | 24% | 93% |  |
+| 4 | 40% | 69% | Median |
+| 5 | 24% | 29% |  |
+| 6 | 4% | 4% |  |
 | 7 | 0% | 0% |  |
 
 ### Freie Wähler (RE)
@@ -494,11 +493,10 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 36% | 100% |  |
-| 2 | 55% | 64% | Median |
-| 3 | 8% | 9% |  |
-| 4 | 0.1% | 0.1% |  |
-| 5 | 0% | 0% |  |
+| 1 | 48% | 100% |  |
+| 2 | 48% | 52% | Median |
+| 3 | 4% | 4% |  |
+| 4 | 0% | 0% |  |
 
 ### Partei des Fortschritts (RE)
 
@@ -526,13 +524,13 @@ Only polls for which at least the sample size has been published are included in
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
-| 12 | 0.3% | 100% |  |
-| 13 | 3% | 99.7% |  |
-| 14 | 29% | 97% |  |
-| 15 | 35% | 68% | Median |
-| 16 | 24% | 33% |  |
+| 12 | 0.6% | 100% |  |
+| 13 | 4% | 99.4% |  |
+| 14 | 23% | 95% |  |
+| 15 | 41% | 72% | Median |
+| 16 | 24% | 31% |  |
 | 17 | 6% | 8% |  |
-| 18 | 2% | 2% |  |
+| 18 | 1.5% | 2% |  |
 | 19 | 0.2% | 0.3% |  |
 | 20 | 0% | 0% |  |
 
@@ -547,10 +545,10 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 11% | 100% |  |
-| 4 | 60% | 89% | Median |
-| 5 | 26% | 29% |  |
-| 6 | 2% | 2% |  |
+| 3 | 14% | 100% |  |
+| 4 | 70% | 86% | Median |
+| 5 | 16% | 16% |  |
+| 6 | 0.6% | 0.7% |  |
 | 7 | 0% | 0% |  |
 
 ### Familienpartei Deutschlands (EPP)
@@ -594,17 +592,17 @@ Only polls for which at least the sample size has been published are included in
 | 18 | 0% | 100% |  |
 | 19 | 0% | 100% |  |
 | 20 | 0.1% | 100% |  |
-| 21 | 0.2% | 99.9% |  |
-| 22 | 1.0% | 99.7% |  |
-| 23 | 3% | 98.7% |  |
-| 24 | 11% | 96% |  |
-| 25 | 17% | 84% |  |
-| 26 | 22% | 67% | Median |
-| 27 | 24% | 45% |  |
-| 28 | 13% | 21% |  |
-| 29 | 7% | 8% |  |
-| 30 | 0.3% | 0.5% |  |
-| 31 | 0.1% | 0.1% |  |
+| 21 | 0% | 99.9% |  |
+| 22 | 0.8% | 99.9% |  |
+| 23 | 1.2% | 99.1% |  |
+| 24 | 7% | 98% |  |
+| 25 | 14% | 91% |  |
+| 26 | 22% | 77% |  |
+| 27 | 27% | 55% | Median |
+| 28 | 22% | 28% |  |
+| 29 | 6% | 7% |  |
+| 30 | 0.5% | 0.8% |  |
+| 31 | 0.4% | 0.4% |  |
 | 32 | 0% | 0% |  |
 
 ### Die PARTEI (NI)
@@ -615,10 +613,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 44% | 100% | Last Result |
-| 1 | 54% | 56% | Median |
-| 2 | 2% | 2% |  |
-| 3 | 0% | 0% |  |
+| 0 | 47% | 100% | Last Result |
+| 1 | 53% | 53% | Median |
+| 2 | 0% | 0% |  |
 
 ### Bündnis Sahra Wagenknecht (NI)
 
@@ -629,13 +626,14 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 0.5% | 100% |  |
-| 2 | 22% | 99.5% |  |
-| 3 | 39% | 78% | Median |
-| 4 | 23% | 39% |  |
-| 5 | 14% | 16% |  |
-| 6 | 1.4% | 1.4% |  |
-| 7 | 0% | 0% |  |
+| 1 | 0.4% | 100% |  |
+| 2 | 15% | 99.6% |  |
+| 3 | 35% | 84% | Median |
+| 4 | 24% | 49% |  |
+| 5 | 21% | 25% |  |
+| 6 | 4% | 4% |  |
+| 7 | 0.1% | 0.1% |  |
+| 8 | 0% | 0% |  |
 
 ### Basisdemokratische Partei Deutschland (*)
 
@@ -645,8 +643,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 96% | 100% | Last Result, Median |
-| 1 | 4% | 4% |  |
+| 0 | 98% | 100% | Last Result, Median |
+| 1 | 2% | 2% |  |
 | 2 | 0% | 0% |  |
 
 
@@ -658,11 +656,11 @@ Only polls for which at least the sample size has been published are included in
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Alternative für Deutschland (ESN) | 0 | 26 | 0% | 24–28 | 24–29 | 23–29 | 22–29 |
-| Christlich Demokratische Union Deutschlands (EPP) – Christlich-Soziale Union in Bayern (EPP) – Familienpartei Deutschlands (EPP) – Ökologisch-Demokratische Partei (EPP) | 0 | 19 | 0% | 18–21 | 18–21 | 17–22 | 16–23 |
+| Alternative für Deutschland (ESN) | 0 | 27 | 0% | 25–28 | 24–29 | 24–29 | 22–30 |
+| Christlich Demokratische Union Deutschlands (EPP) – Christlich-Soziale Union in Bayern (EPP) – Familienpartei Deutschlands (EPP) – Ökologisch-Demokratische Partei (EPP) | 0 | 19 | 0% | 18–21 | 17–21 | 17–22 | 16–23 |
 | Sozialdemokratische Partei Deutschlands (S&D) | 0 | 14 | 0% | 12–16 | 12–16 | 11–16 | 11–17 |
-| Freie Demokratische Partei (RE) – Freie Wähler (RE) – Partei des Fortschritts (RE) | 0 | 6 | 0% | 4–7 | 4–7 | 4–7 | 3–8 |
-| Bündnis Sahra Wagenknecht (NI) – Die PARTEI (NI) | 0 | 4 | 0% | 2–5 | 2–6 | 2–6 | 2–6 |
+| Freie Demokratische Partei (RE) – Freie Wähler (RE) – Partei des Fortschritts (RE) | 0 | 6 | 0% | 4–7 | 4–7 | 3–7 | 3–8 |
+| Bündnis Sahra Wagenknecht (NI) – Die PARTEI (NI) | 0 | 4 | 0% | 2–6 | 2–6 | 2–7 | 2–7 |
 
 ### Alternative für Deutschland (ESN)
 
@@ -691,17 +689,17 @@ Only polls for which at least the sample size has been published are included in
 | 18 | 0% | 100% |  |
 | 19 | 0% | 100% |  |
 | 20 | 0.1% | 100% |  |
-| 21 | 0.2% | 99.9% |  |
-| 22 | 1.0% | 99.7% |  |
-| 23 | 3% | 98.7% |  |
-| 24 | 11% | 96% |  |
-| 25 | 17% | 84% |  |
-| 26 | 22% | 67% | Median |
-| 27 | 24% | 45% |  |
-| 28 | 13% | 21% |  |
-| 29 | 7% | 8% |  |
-| 30 | 0.3% | 0.5% |  |
-| 31 | 0.1% | 0.1% |  |
+| 21 | 0% | 99.9% |  |
+| 22 | 0.8% | 99.9% |  |
+| 23 | 1.2% | 99.1% |  |
+| 24 | 7% | 98% |  |
+| 25 | 14% | 91% |  |
+| 26 | 22% | 77% |  |
+| 27 | 27% | 55% | Median |
+| 28 | 22% | 28% |  |
+| 29 | 6% | 7% |  |
+| 30 | 0.5% | 0.8% |  |
+| 31 | 0.4% | 0.4% |  |
 | 32 | 0% | 0% |  |
 
 ### Christlich Demokratische Union Deutschlands (EPP) – Christlich-Soziale Union in Bayern (EPP) – Familienpartei Deutschlands (EPP) – Ökologisch-Demokratische Partei (EPP)
@@ -727,14 +725,14 @@ Only polls for which at least the sample size has been published are included in
 | 14 | 0% | 100% |  |
 | 15 | 0.2% | 100% |  |
 | 16 | 0.4% | 99.8% |  |
-| 17 | 4% | 99.5% |  |
-| 18 | 25% | 96% |  |
-| 19 | 33% | 71% | Median |
-| 20 | 19% | 37% |  |
-| 21 | 14% | 19% |  |
-| 22 | 4% | 4% |  |
-| 23 | 0.6% | 0.7% |  |
-| 24 | 0.1% | 0.2% |  |
+| 17 | 5% | 99.4% |  |
+| 18 | 25% | 94% |  |
+| 19 | 39% | 69% | Median |
+| 20 | 17% | 31% |  |
+| 21 | 10% | 13% |  |
+| 22 | 2% | 3% |  |
+| 23 | 0.4% | 0.6% |  |
+| 24 | 0.1% | 0.1% |  |
 | 25 | 0% | 0% |  |
 
 ### Sozialdemokratische Partei Deutschlands (S&D)
@@ -753,14 +751,14 @@ Only polls for which at least the sample size has been published are included in
 | 7 | 0% | 100% |  |
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
-| 10 | 0.2% | 100% |  |
-| 11 | 3% | 99.8% |  |
+| 10 | 0% | 100% |  |
+| 11 | 4% | 100% |  |
 | 12 | 12% | 96% |  |
-| 13 | 28% | 85% |  |
-| 14 | 37% | 57% | Median |
-| 15 | 8% | 20% |  |
-| 16 | 12% | 12% |  |
-| 17 | 0.3% | 0.6% |  |
+| 13 | 32% | 85% |  |
+| 14 | 30% | 53% | Median |
+| 15 | 8% | 22% |  |
+| 16 | 14% | 14% |  |
+| 17 | 0.3% | 0.5% |  |
 | 18 | 0.2% | 0.2% |  |
 | 19 | 0% | 0% |  |
 
@@ -773,11 +771,11 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 0.8% | 100% |  |
-| 4 | 12% | 99.2% |  |
-| 5 | 34% | 87% |  |
-| 6 | 34% | 53% | Median |
-| 7 | 17% | 19% |  |
+| 3 | 5% | 100% |  |
+| 4 | 15% | 95% |  |
+| 5 | 27% | 80% |  |
+| 6 | 32% | 53% | Median |
+| 7 | 19% | 21% |  |
 | 8 | 2% | 2% |  |
 | 9 | 0% | 0% |  |
 
@@ -789,18 +787,18 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0.1% | 100% |  |
-| 2 | 12% | 99.9% |  |
-| 3 | 24% | 88% |  |
-| 4 | 36% | 65% | Median |
-| 5 | 19% | 28% |  |
-| 6 | 9% | 10% |  |
-| 7 | 0.2% | 0.2% |  |
+| 2 | 10% | 99.9% |  |
+| 3 | 19% | 90% |  |
+| 4 | 36% | 70% | Median |
+| 5 | 16% | 34% |  |
+| 6 | 15% | 18% |  |
+| 7 | 2% | 3% |  |
 | 8 | 0% | 0% |  |
 
 
 ## Technical Information
 
-+ **Number of polls included in this average:** 8
++ **Number of polls included in this average:** 9
 + **Lowest number of simulations done in a poll included in this average:** 2,097,152
-+ **Total number of simulations done in the polls included in this average:** 16,777,216
++ **Total number of simulations done in the polls included in this average:** 18,874,368
 + **Error estimate:** 3.35%

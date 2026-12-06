@@ -10,7 +10,11 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 27.4% | 25.4–29.4% | 24.9–30.0% | 24.5–30.4% | 23.6–31.3% |
+| N/A | [Poll Average](average.html) | 27.6% | 25.5–29.6% | 25.0–30.1% | 24.5–30.6% | 23.6–31.4% |
+| [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 27.0% | 25.5–28.5% | 25.1–29.0% | 24.8–29.4% | 24.1–30.1% |
+| [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 29.0% | 27.5–30.5% | 27.1–31.0% | 26.7–31.3% | 26.0–32.1% |
+| [27–30 November 2026](2026-11-30-INSAandYouGov.html) | INSA and YouGov <br> BILD | 28.0% | 26.7–29.3% | 26.4–29.7% | 26.1–30.0% | 25.5–30.6% |
+| [24–30 November 2026](2026-11-30-Forsa.html) | Forsa <br> RTL n-tv | 26.0% | 24.7–27.3% | 24.3–27.7% | 24.0–28.0% | 23.4–28.7% |
 | [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 28.0% | 26.4–29.7% | 25.9–30.2% | 25.5–30.6% | 24.7–31.4% |
 | [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 28.0% | 26.3–29.8% | 25.8–30.4% | 25.4–30.8% | 24.6–31.7% |
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 28.0% | 26.7–29.3% | 26.4–29.7% | 26.1–30.0% | 25.5–30.7% |
@@ -671,16 +675,16 @@ The following table shows the probability mass function per percentage block of 
 | 19.5–20.5% | 0% | 100% |  |
 | 20.5–21.5% | 0% | 100% |  |
 | 21.5–22.5% | 0% | 100% |  |
-| 22.5–23.5% | 0.4% | 99.9% |  |
-| 23.5–24.5% | 2% | 99.5% |  |
-| 24.5–25.5% | 9% | 97% |  |
-| 25.5–26.5% | 18% | 88% |  |
-| 26.5–27.5% | 24% | 70% | Median |
-| 27.5–28.5% | 22% | 46% |  |
-| 28.5–29.5% | 15% | 24% |  |
-| 29.5–30.5% | 7% | 9% |  |
-| 30.5–31.5% | 2% | 2% |  |
-| 31.5–32.5% | 0.3% | 0.3% |  |
+| 22.5–23.5% | 0.4% | 100% |  |
+| 23.5–24.5% | 2% | 99.6% |  |
+| 24.5–25.5% | 7% | 97% |  |
+| 25.5–26.5% | 16% | 90% |  |
+| 26.5–27.5% | 23% | 74% |  |
+| 27.5–28.5% | 23% | 51% | Median |
+| 28.5–29.5% | 17% | 28% |  |
+| 29.5–30.5% | 8% | 11% |  |
+| 30.5–31.5% | 2% | 3% |  |
+| 31.5–32.5% | 0.3% | 0.4% |  |
 | 32.5–33.5% | 0% | 0% |  |
 
 
@@ -692,7 +696,11 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 26 | 24–28 | 24–29 | 23–29 | 22–29 |
+| N/A | [Poll Average](average.html) | 27 | 25–28 | 24–29 | 24–29 | 22–30 |
+| [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 26 | 24–27 | 24–27 | 23–28 | 23–29 |
+| [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 28 | 27–29 | 26–29 | 26–30 | 25–31 |
+| [27–30 November 2026](2026-11-30-INSAandYouGov.html) | INSA and YouGov <br> BILD | 28 | 28 | 26–28 | 26–28 | 24–28 |
+| [24–30 November 2026](2026-11-30-Forsa.html) | Forsa <br> RTL n-tv | 25 | 24–26 | 24–26 | 23–26 | 22–27 |
 | [23–27 November 2026](2026-11-27-INSAandYouGov.html) | INSA and YouGov <br> BILD | 27 | 25–29 | 25–29 | 25–29 | 24–29 |
 | [24–26 November 2026](2026-11-26-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 27 | 25–27 | 25–29 | 25–29 | 24–31 |
 | [20–23 November 2026](2026-11-23-INSAandYouGov.html) | INSA and YouGov <br> BILD | 26 | 25–28 | 25–28 | 25–28 | 24–30 |
@@ -1353,17 +1361,17 @@ The following table shows the probability mass function per seat for the [poll a
 | 18 | 0% | 100% |  |
 | 19 | 0% | 100% |  |
 | 20 | 0.1% | 100% |  |
-| 21 | 0.2% | 99.9% |  |
-| 22 | 1.0% | 99.7% |  |
-| 23 | 3% | 98.7% |  |
-| 24 | 11% | 96% |  |
-| 25 | 17% | 84% |  |
-| 26 | 22% | 67% | Median |
-| 27 | 24% | 45% |  |
-| 28 | 13% | 21% |  |
-| 29 | 7% | 8% |  |
-| 30 | 0.3% | 0.5% |  |
-| 31 | 0.1% | 0.1% |  |
+| 21 | 0% | 99.9% |  |
+| 22 | 0.8% | 99.9% |  |
+| 23 | 1.2% | 99.1% |  |
+| 24 | 7% | 98% |  |
+| 25 | 14% | 91% |  |
+| 26 | 22% | 77% |  |
+| 27 | 27% | 55% | Median |
+| 28 | 22% | 28% |  |
+| 29 | 6% | 7% |  |
+| 30 | 0.5% | 0.8% |  |
+| 31 | 0.4% | 0.4% |  |
 | 32 | 0% | 0% |  |
 
 
