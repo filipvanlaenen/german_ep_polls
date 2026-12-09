@@ -10,10 +10,10 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 27.8% | 25.8–29.8% | 25.2–30.3% | 24.7–30.7% | 23.7–31.6% |
-| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 28.5% | N/A | N/A | N/A | N/A |
+| N/A | [Poll Average](average.html) | 27.7% | 25.6–29.7% | 25.0–30.2% | 24.6–30.6% | 23.7–31.5% |
+| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 28.5% | 27.2–29.8% | 26.9–30.2% | 26.6–30.5% | 26.0–31.2% |
 | [2–7 December 2026](2026-12-07-GMS.html) | GMS | 28.0% | 26.2–29.8% | 25.7–30.3% | 25.3–30.8% | 24.4–31.7% |
-| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 26.0% | N/A | N/A | N/A | N/A |
+| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 26.0% | 24.7–27.4% | 24.3–27.7% | 24.0–28.1% | 23.4–28.7% |
 | [30 November–4 December 2026](2026-12-04-INSAandYouGov.html) | INSA and YouGov | 28.0% | 26.4–29.7% | 25.9–30.2% | 25.5–30.6% | 24.8–31.5% |
 | [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 27.0% | 25.5–28.5% | 25.1–29.0% | 24.8–29.4% | 24.1–30.1% |
 | [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 29.0% | 27.5–30.5% | 27.1–31.0% | 26.7–31.3% | 26.0–32.1% |
@@ -681,16 +681,15 @@ The following table shows the probability mass function per percentage block of 
 | 21.5–22.5% | 0% | 100% |  |
 | 22.5–23.5% | 0.3% | 100% |  |
 | 23.5–24.5% | 2% | 99.6% |  |
-| 24.5–25.5% | 6% | 98% |  |
-| 25.5–26.5% | 14% | 92% |  |
-| 26.5–27.5% | 23% | 78% |  |
-| 27.5–28.5% | 24% | 56% | Median |
-| 28.5–29.5% | 19% | 32% |  |
-| 29.5–30.5% | 9% | 13% |  |
-| 30.5–31.5% | 3% | 3% |  |
-| 31.5–32.5% | 0.5% | 0.5% |  |
+| 24.5–25.5% | 7% | 98% |  |
+| 25.5–26.5% | 15% | 91% |  |
+| 26.5–27.5% | 22% | 75% |  |
+| 27.5–28.5% | 23% | 54% | Median |
+| 28.5–29.5% | 19% | 30% |  |
+| 29.5–30.5% | 9% | 12% |  |
+| 30.5–31.5% | 2% | 3% |  |
+| 31.5–32.5% | 0.4% | 0.4% |  |
 | 32.5–33.5% | 0% | 0% |  |
-| 33.5–34.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -702,9 +701,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 27 | 25–29 | 24–29 | 24–30 | 22–30 |
-| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov |  |  |  |  |  |
+| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 27 | 26–29 | 26–29 | 25–29 | 25–30 |
 | [2–7 December 2026](2026-12-07-GMS.html) | GMS | 28 | 25–30 | 25–30 | 24–30 | 23–30 |
-| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa |  |  |  |  |  |
+| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 25 | 24–25 | 24–26 | 24–26 | 22–27 |
 | [30 November–4 December 2026](2026-12-04-INSAandYouGov.html) | INSA and YouGov | 26 | 26–29 | 25–29 | 25–29 | 24–29 |
 | [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 26 | 24–27 | 24–27 | 23–28 | 23–29 |
 | [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 28 | 27–29 | 26–29 | 26–30 | 25–31 |
@@ -1371,16 +1370,16 @@ The following table shows the probability mass function per seat for the [poll a
 | 19 | 0% | 100% |  |
 | 20 | 0.1% | 100% |  |
 | 21 | 0% | 99.9% |  |
-| 22 | 0.8% | 99.9% |  |
-| 23 | 1.2% | 99.1% |  |
+| 22 | 0.7% | 99.9% |  |
+| 23 | 1.1% | 99.2% |  |
 | 24 | 6% | 98% |  |
-| 25 | 14% | 92% |  |
-| 26 | 20% | 79% |  |
-| 27 | 31% | 58% | Median |
-| 28 | 14% | 27% |  |
-| 29 | 10% | 13% |  |
-| 30 | 3% | 4% |  |
-| 31 | 0.4% | 0.4% |  |
+| 25 | 19% | 92% |  |
+| 26 | 18% | 73% |  |
+| 27 | 29% | 55% | Median |
+| 28 | 14% | 26% |  |
+| 29 | 9% | 12% |  |
+| 30 | 3% | 3% |  |
+| 31 | 0.3% | 0.3% |  |
 | 32 | 0% | 0% |  |
 
 

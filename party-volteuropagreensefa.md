@@ -10,10 +10,10 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 0.8% | 0.5–1.4% | 0.4–1.7% | 0.4–1.9% | 0.3–2.3% |
-| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 0.8% | N/A | N/A | N/A | N/A |
+| N/A | [Poll Average](average.html) | 0.8% | 0.5–1.3% | 0.4–1.6% | 0.4–1.8% | 0.3–2.3% |
+| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 0.8% | 0.6–1.2% | 0.6–1.3% | 0.5–1.4% | 0.4–1.5% |
 | [2–7 December 2026](2026-12-07-GMS.html) | GMS | 1.5% | 1.1–2.1% | 1.0–2.3% | 0.9–2.4% | 0.7–2.8% |
-| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 0.7% | N/A | N/A | N/A | N/A |
+| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 0.7% | 0.5–1.0% | 0.4–1.1% | 0.4–1.2% | 0.3–1.3% |
 | [30 November–4 December 2026](2026-12-04-INSAandYouGov.html) | INSA and YouGov | 0.8% | 0.5–1.2% | 0.4–1.3% | 0.4–1.4% | 0.3–1.7% |
 | [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 0.8% | 0.5–1.2% | 0.5–1.3% | 0.4–1.4% | 0.3–1.6% |
 | [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 0.7% | 0.5–1.0% | 0.4–1.1% | 0.4–1.2% | 0.3–1.4% |
@@ -657,9 +657,9 @@ The following table shows the probability mass function per percentage block of 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 13% | 100% | Last Result |
-| 0.5–1.5% | 80% | 87% | Median |
-| 1.5–2.5% | 7% | 7% |  |
-| 2.5–3.5% | 0.2% | 0.2% |  |
+| 0.5–1.5% | 82% | 87% | Median |
+| 1.5–2.5% | 5% | 5% |  |
+| 2.5–3.5% | 0.1% | 0.1% |  |
 | 3.5–4.5% | 0% | 0% |  |
 
 
@@ -672,9 +672,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
-| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov |  |  |  |  |  |
+| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 1 | 1 | 1 | 0–1 | 0–2 |
 | [2–7 December 2026](2026-12-07-GMS.html) | GMS | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
-| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa |  |  |  |  |  |
+| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 1 | 1 | 1 | 0–1 | 0–1 |
 | [30 November–4 December 2026](2026-12-04-INSAandYouGov.html) | INSA and YouGov | 1 | 1 | 0–1 | 0–1 | 0–2 |
 | [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 1 | 1 | 0–1 | 0–1 | 0–2 |
 | [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -1319,9 +1319,9 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 12% | 100% | Last Result |
-| 1 | 84% | 88% | Median |
-| 2 | 4% | 4% |  |
+| 0 | 10% | 100% | Last Result |
+| 1 | 86% | 90% | Median |
+| 2 | 3% | 3% |  |
 | 3 | 0% | 0% |  |
 
 

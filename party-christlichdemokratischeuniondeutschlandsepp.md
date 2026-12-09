@@ -10,10 +10,10 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 15.9% | 14.5–17.7% | 14.1–18.3% | 13.8–18.8% | 13.2–19.7% |
-| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 15.4% | N/A | N/A | N/A | N/A |
+| N/A | [Poll Average](average.html) | 16.0% | 14.5–17.6% | 14.2–18.2% | 13.9–18.7% | 13.3–19.6% |
+| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 15.4% | 14.4–16.5% | 14.1–16.8% | 13.9–17.1% | 13.4–17.6% |
 | [2–7 December 2026](2026-12-07-GMS.html) | GMS | 16.5% | 15.1–18.1% | 14.7–18.6% | 14.4–19.0% | 13.7–19.7% |
-| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 16.6% | N/A | N/A | N/A | N/A |
+| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 16.6% | 15.5–17.7% | 15.2–18.1% | 14.9–18.4% | 14.4–18.9% |
 | [30 November–4 December 2026](2026-12-04-INSAandYouGov.html) | INSA and YouGov | 15.8% | 14.5–17.2% | 14.1–17.6% | 13.8–17.9% | 13.2–18.6% |
 | [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 15.8% | 14.6–17.1% | 14.3–17.5% | 14.0–17.8% | 13.4–18.4% |
 | [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 15.0% | 13.9–16.2% | 13.5–16.6% | 13.3–16.9% | 12.7–17.5% |
@@ -669,14 +669,14 @@ The following table shows the probability mass function per percentage block of 
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
-| 12.5–13.5% | 1.3% | 100% |  |
-| 13.5–14.5% | 10% | 98.7% |  |
-| 14.5–15.5% | 26% | 89% |  |
-| 15.5–16.5% | 31% | 63% | Median |
-| 16.5–17.5% | 19% | 32% |  |
-| 17.5–18.5% | 9% | 12% |  |
-| 18.5–19.5% | 3% | 4% |  |
-| 19.5–20.5% | 0.6% | 0.7% |  |
+| 12.5–13.5% | 1.1% | 100% |  |
+| 13.5–14.5% | 9% | 98.9% |  |
+| 14.5–15.5% | 26% | 90% |  |
+| 15.5–16.5% | 32% | 63% | Median |
+| 16.5–17.5% | 20% | 31% |  |
+| 17.5–18.5% | 8% | 11% |  |
+| 18.5–19.5% | 2% | 3% |  |
+| 19.5–20.5% | 0.5% | 0.5% |  |
 | 20.5–21.5% | 0.1% | 0.1% |  |
 | 21.5–22.5% | 0% | 0% |  |
 
@@ -690,9 +690,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 15 | 14–16 | 13–17 | 13–17 | 12–18 |
-| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov |  |  |  |  |  |
+| [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 14 | 13–16 | 13–17 | 13–17 | 12–17 |
 | [2–7 December 2026](2026-12-07-GMS.html) | GMS | 16 | 15–17 | 15–17 | 14–18 | 13–19 |
-| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa |  |  |  |  |  |
+| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 16 | 16 | 15–16 | 15–17 | 14–18 |
 | [30 November–4 December 2026](2026-12-04-INSAandYouGov.html) | INSA and YouGov | 15 | 15 | 14–16 | 13–16 | 13–17 |
 | [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 15 | 14–17 | 14–17 | 14–17 | 13–17 |
 | [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 15 | 13–15 | 13–15 | 12–16 | 12–16 |
@@ -1349,14 +1349,14 @@ The following table shows the probability mass function per seat for the [poll a
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
-| 12 | 0.7% | 100% |  |
-| 13 | 5% | 99.3% |  |
-| 14 | 25% | 94% |  |
-| 15 | 38% | 69% | Median |
-| 16 | 22% | 31% |  |
+| 12 | 0.6% | 100% |  |
+| 13 | 5% | 99.4% |  |
+| 14 | 24% | 94% |  |
+| 15 | 33% | 70% | Median |
+| 16 | 28% | 37% |  |
 | 17 | 7% | 9% |  |
 | 18 | 2% | 2% |  |
-| 19 | 0.4% | 0.5% |  |
+| 19 | 0.3% | 0.4% |  |
 | 20 | 0.1% | 0.1% |  |
 | 21 | 0% | 0% |  |
 
