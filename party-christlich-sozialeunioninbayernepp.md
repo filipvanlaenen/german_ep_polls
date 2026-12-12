@@ -10,10 +10,11 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 4.4% | 3.7–5.1% | 3.5–5.4% | 3.3–5.6% | 3.0–6.1% |
+| N/A | [Poll Average](average.html) | 4.3% | 3.6–5.1% | 3.5–5.4% | 3.3–5.6% | 3.0–6.1% |
+| [7–9 December 2026](2026-12-09-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 4.2% | 3.5–5.2% | 3.3–5.4% | 3.2–5.6% | 2.9–6.1% |
 | [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 4.6% | 4.0–5.2% | 3.9–5.4% | 3.7–5.6% | 3.5–5.9% |
 | [2–7 December 2026](2026-12-07-GMS.html) | GMS | 4.4% | 3.7–5.4% | 3.5–5.6% | 3.3–5.9% | 3.0–6.4% |
-| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 4.4% | 3.9–5.1% | 3.7–5.3% | 3.6–5.5% | 3.3–5.8% |
+| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa <br> RTL n-tv | 4.4% | 3.9–5.1% | 3.7–5.3% | 3.6–5.5% | 3.3–5.8% |
 | [30 November–4 December 2026](2026-12-04-INSAandYouGov.html) | INSA and YouGov | 4.2% | 3.5–5.0% | 3.3–5.3% | 3.2–5.5% | 2.9–5.9% |
 | [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 4.2% | 3.6–5.0% | 3.4–5.2% | 3.3–5.4% | 3.0–5.8% |
 | [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 4.0% | 3.4–4.7% | 3.2–4.9% | 3.1–5.1% | 2.9–5.5% |
@@ -659,8 +660,8 @@ The following table shows the probability mass function per percentage block of 
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
 | 1.5–2.5% | 0% | 100% |  |
-| 2.5–3.5% | 7% | 100% |  |
-| 3.5–4.5% | 57% | 93% | Median |
+| 2.5–3.5% | 8% | 100% |  |
+| 3.5–4.5% | 57% | 92% | Median |
 | 4.5–5.5% | 33% | 36% |  |
 | 5.5–6.5% | 3% | 3% |  |
 | 6.5–7.5% | 0.1% | 0.1% |  |
@@ -676,9 +677,10 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
+| [7–9 December 2026](2026-12-09-ForschungsgruppeWahlen.html) | Forschungsgruppe Wahlen <br> ZDF | 5 | 4–5 | 4–5 | 3–5 | 3–6 |
 | [4–7 December 2026](2026-12-07-INSAandYouGov.html) | INSA and YouGov | 5 | 4–5 | 3–5 | 3–6 | 3–6 |
 | [2–7 December 2026](2026-12-07-GMS.html) | GMS | 4 | 4–5 | 3–5 | 3–5 | 3–6 |
-| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa | 4 | 4–5 | 4–5 | 4–5 | 3–5 |
+| [1–7 December 2026](2026-12-07-Forsa.html) | Forsa <br> RTL n-tv | 4 | 4–5 | 4–5 | 4–5 | 3–5 |
 | [30 November–4 December 2026](2026-12-04-INSAandYouGov.html) | INSA and YouGov | 4 | 3–5 | 3–5 | 3–5 | 2–6 |
 | [30 November–2 December 2026](2026-12-02-Infratestdimap.html) | Infratest dimap <br> ARD | 4 | 3–5 | 3–5 | 3–5 | 3–5 |
 | [23 November–1 December 2026](2026-12-01-pollytix.html) | pollytix | 4 | 3–5 | 3–5 | 3–5 | 3–5 |
@@ -1327,9 +1329,9 @@ The following table shows the probability mass function per seat for the [poll a
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 13% | 100% |  |
-| 4 | 65% | 87% | Median |
-| 5 | 21% | 22% |  |
-| 6 | 1.0% | 1.0% |  |
+| 4 | 60% | 87% | Median |
+| 5 | 26% | 28% |  |
+| 6 | 1.3% | 1.3% |  |
 | 7 | 0% | 0% |  |
 
 
